@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T17:06:05+00:00",
+ "atualizado": "2026-12-24T20:58:59+00:00",
  "ve_visualizacoes": true,
  "testes": [
   {
@@ -11,11 +11,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhVYtAosUJ-/",
-   "views": 4,
-   "reach": 4,
+   "views": 7,
+   "reach": 7,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 1.4
+   "assistido_s": 1.9
   },
   {
    "id": "18151519276575209",
@@ -26,11 +26,41 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhVlRz1x6vR/",
-   "views": 2,
+   "views": 7,
+   "reach": 6,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 4.2
+  },
+  {
+   "id": "18132606365511733",
+   "tema": "historia-palco",
+   "arquivo": "h-historia-palco.mp4",
+   "postado_em": "2026-12-24T17:34:33.490794+00:00",
+   "titulo": "Alguns legados não são herdados. São escolhidos.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhVv-KVhyfq/",
+   "views": 0,
    "reach": 0,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 3.6
+   "assistido_s": 0.0
+  },
+  {
+   "id": "17962578669292423",
+   "tema": "historia-arvore",
+   "arquivo": "h-historia-arvore.mp4",
+   "postado_em": "2026-12-24T19:29:24.319865+00:00",
+   "titulo": "Árvore não dá fruto sozinha.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhV9HTcBa1w/",
+   "views": 7,
+   "reach": 7,
+   "saved": 1,
+   "shares": 0,
+   "assistido_s": 3.4
   }
  ],
  "antigos": [
@@ -41,8 +71,8 @@
    "curtidas": 30,
    "comentarios": 9,
    "link": "https://www.instagram.com/reel/Dg8ULwFMdhN/",
-   "views": 759,
-   "reach": 441,
+   "views": 760,
+   "reach": 444,
    "saved": 0,
    "shares": 0,
    "assistido_s": 8.4
@@ -54,7 +84,7 @@
    "curtidas": 80,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DglKN6IsOr8/",
-   "views": 2015,
+   "views": 2016,
    "reach": 1446,
    "saved": 6,
    "shares": 17,
@@ -197,7 +227,7 @@
    "curtidas": 31,
    "comentarios": 7,
    "link": "https://www.instagram.com/reel/DfnaAdPuLXD/",
-   "views": 1275,
+   "views": 1276,
    "reach": 831,
    "saved": 4,
    "shares": 4,
@@ -1016,8 +1046,8 @@
    "curtidas": 532,
    "comentarios": 54,
    "link": "https://www.instagram.com/reel/DPoTQHKkSNm/",
-   "views": 16044,
-   "reach": 9215,
+   "views": 16046,
+   "reach": 9221,
    "saved": 18,
    "shares": 40,
    "assistido_s": 8.7
@@ -1164,32 +1194,6 @@
    "saved": 3,
    "shares": 0,
    "assistido_s": 14.7
-  },
-  {
-   "id": "17890428305973124",
-   "postado_em": "2024-01-24T14:53:33+0000",
-   "titulo": "Hoje é seu dia meu bem, parabéns ! ",
-   "curtidas": 235,
-   "comentarios": 37,
-   "link": "https://www.instagram.com/reel/C2fK7TLMzn6/",
-   "views": 4664,
-   "reach": 18,
-   "saved": 8,
-   "shares": 0,
-   "assistido_s": 36.3
-  },
-  {
-   "id": "17892577574944098",
-   "postado_em": "2023-12-05T18:03:17+0000",
-   "titulo": "02.12.2023",
-   "curtidas": 782,
-   "comentarios": 179,
-   "link": "https://www.instagram.com/reel/C0evNZHOCLc/",
-   "views": 19306,
-   "reach": 292,
-   "saved": 27,
-   "shares": 0,
-   "assistido_s": 32.5
   }
  ]
 }
