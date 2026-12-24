@@ -1,6 +1,13 @@
 {
- "atualizado": "2026-12-24T20:58:59+00:00",
+ "atualizado": "2026-12-24T21:21:41+00:00",
  "ve_visualizacoes": true,
+ "limite": {
+  "quota_usage": 5,
+  "config": {
+   "quota_total": 100,
+   "quota_duration": 86400
+  }
+ },
  "testes": [
   {
    "id": "18144606322724965",
@@ -61,6 +68,21 @@
    "saved": 1,
    "shares": 0,
    "assistido_s": 3.4
+  },
+  {
+   "id": "18079355939668362",
+   "tema": "emocao",
+   "arquivo": "002-emocao.mp4",
+   "postado_em": "2026-12-24T21:13:42.691979+00:00",
+   "titulo": "Sua emoção manda em você?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhWJCt3CyUj/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
   }
  ],
  "antigos": [
@@ -1179,19 +1201,6 @@
    "views": 3660,
    "reach": 24,
    "saved": 10,
-   "shares": 0,
-   "assistido_s": 14.7
-  },
-  {
-   "id": "17854855872131052",
-   "postado_em": "2024-02-27T19:25:27+0000",
-   "titulo": "Marca o seu @ aqui pra ele entender essa indireta ",
-   "curtidas": 271,
-   "comentarios": 39,
-   "link": "https://www.instagram.com/reel/C33IYjHOtfo/",
-   "views": 8407,
-   "reach": 55,
-   "saved": 3,
    "shares": 0,
    "assistido_s": 14.7
   }
