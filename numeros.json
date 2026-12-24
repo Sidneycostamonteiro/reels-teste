@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T14:33:49+00:00",
+ "atualizado": "2026-12-24T17:06:05+00:00",
  "ve_visualizacoes": true,
  "testes": [
   {
@@ -11,11 +11,26 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhVYtAosUJ-/",
-   "views": 0,
+   "views": 4,
+   "reach": 4,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 1.4
+  },
+  {
+   "id": "18151519276575209",
+   "tema": "historia-almoxarifado",
+   "arquivo": "h-historia-almoxarifado.mp4",
+   "postado_em": "2026-12-24T16:01:07.019174+00:00",
+   "titulo": "Do almoxarifado a sucessor: tudo tem um início.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhVlRz1x6vR/",
+   "views": 2,
    "reach": 0,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 0.0
+   "assistido_s": 3.6
   }
  ],
  "antigos": [
@@ -641,7 +656,7 @@
    "reach": 940,
    "saved": 2,
    "shares": 1,
-   "assistido_s": 16.0
+   "assistido_s": 16.1
   },
   {
    "id": "18149483389518204",
@@ -1001,7 +1016,7 @@
    "curtidas": 532,
    "comentarios": 54,
    "link": "https://www.instagram.com/reel/DPoTQHKkSNm/",
-   "views": 16043,
+   "views": 16044,
    "reach": 9215,
    "saved": 18,
    "shares": 40,
@@ -1175,19 +1190,6 @@
    "saved": 27,
    "shares": 0,
    "assistido_s": 32.5
-  },
-  {
-   "id": "17937781520638906",
-   "postado_em": "2023-10-16T01:07:16+0000",
-   "titulo": "Seja a honra, seja a glória pelo século dos séculos",
-   "curtidas": 110,
-   "comentarios": 14,
-   "link": "https://www.instagram.com/reel/CycM6doM9P5/",
-   "views": 2677,
-   "reach": 20,
-   "saved": 4,
-   "shares": 0,
-   "assistido_s": 7.4
   }
  ]
 }
