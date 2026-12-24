@@ -44,8 +44,13 @@ def main():
             continue
         antigos.append({"id": m["id"], "postado_em": m["timestamp"],
                         "titulo": (m.get("caption") or "").split("\n")[0][:90], **linha(m), **insights(m["id"])})
+    try:
+        limite = api("GET", f"{ig}/content_publishing_limit", fields="config,quota_usage")["data"][0]
+    except (RuntimeError, KeyError, IndexError) as e:
+        limite = {"erro": str(e)[:200]}
+    print("limite:", json.dumps(limite))
     agora = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
-    json.dump({"atualizado": agora, "ve_visualizacoes": not sem_permissao, "testes": testes, "antigos": antigos},
+    json.dump({"atualizado": agora, "ve_visualizacoes": not sem_permissao, "limite": limite, "testes": testes, "antigos": antigos},
               open("numeros.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"testes: {len(testes)} | antigos: {len(antigos)} | visualizacoes: {'nao' if sem_permissao else 'sim'}")
 
