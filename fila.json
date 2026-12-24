@@ -11,6 +11,30 @@
  },
  {
   "data": "2026-12-24",
+  "video": "historia-almoxarifado",
+  "arquivo": "h-historia-almoxarifado.mp4",
+  "legenda": "Do almoxarifado a sucessor: tudo tem um início.\n\nSegue @sidneycostaneto para mais.\n\nNarração com voz gerada por IA.",
+  "status": "pendente",
+  "origem": "historia/1-almoxarifado.mp4"
+ },
+ {
+  "data": "2026-12-24",
+  "video": "historia-palco",
+  "arquivo": "h-historia-palco.mp4",
+  "legenda": "Alguns legados não são herdados. São escolhidos.\n\nSegue @sidneycostaneto para mais.\n\nNarração com voz gerada por IA.",
+  "status": "pendente",
+  "origem": "historia/2-palco.mp4"
+ },
+ {
+  "data": "2026-12-24",
+  "video": "historia-arvore",
+  "arquivo": "h-historia-arvore.mp4",
+  "legenda": "Árvore não dá fruto sozinha.\n\nSegue @sidneycostaneto para mais.\n\nNarração com voz gerada por IA.",
+  "status": "pendente",
+  "origem": "historia/3-arvore.mp4"
+ },
+ {
+  "data": "2026-12-24",
   "video": "emocao",
   "arquivo": "002-emocao.mp4",
   "legenda": "Sua emoção manda em você?\n\nSegue @sidneycostaneto para mais.\n\nNarração com voz gerada por IA.",
