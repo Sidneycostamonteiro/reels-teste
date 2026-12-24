@@ -1,0 +1,20 @@
+name: Baixar midias do perfil
+on:
+  workflow_dispatch:
+    inputs:
+      codigos:
+        required: true
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 midias.py
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          CODIGOS: ${{ inputs.codigos }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: midias
+          path: midias
+          retention-days: 1
