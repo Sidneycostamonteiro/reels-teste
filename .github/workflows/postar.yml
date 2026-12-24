@@ -1,0 +1,28 @@
+name: Postar Reel de teste
+on:
+  schedule:            # horarios em UTC; Brasilia = UTC-3 (8 por dia, das 9h07 as 20h57)
+    - cron: "7 12 * * *"
+    - cron: "43 13 * * *"
+    - cron: "19 15 * * *"
+    - cron: "3 17 * * *"
+    - cron: "47 18 * * *"
+    - cron: "31 20 * * *"
+    - cron: "13 22 * * *"
+    - cron: "57 23 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: postar
+jobs:
+  postar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name "reels-bot"
+          git config user.email "reels-bot@users.noreply.github.com"
+      - run: python3 post.py
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
