@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-24T21:21:41+00:00",
+ "atualizado": "2026-12-25T01:29:31+00:00",
  "ve_visualizacoes": true,
  "limite": {
-  "quota_usage": 5,
+  "quota_usage": 7,
   "config": {
    "quota_total": 100,
    "quota_duration": 86400
@@ -33,11 +33,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhVlRz1x6vR/",
-   "views": 7,
-   "reach": 6,
+   "views": 10,
+   "reach": 8,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 4.2
+   "assistido_s": 3.5
   },
   {
    "id": "18132606365511733",
@@ -63,11 +63,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhV9HTcBa1w/",
-   "views": 7,
-   "reach": 7,
+   "views": 9,
+   "reach": 9,
    "saved": 1,
    "shares": 0,
-   "assistido_s": 3.4
+   "assistido_s": 3.6
   },
   {
    "id": "18079355939668362",
@@ -78,6 +78,36 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhWJCt3CyUj/",
+   "views": 5,
+   "reach": 5,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 3.3
+  },
+  {
+   "id": "18028794455939598",
+   "tema": "delegacao",
+   "arquivo": "003-delegacao.mp4",
+   "postado_em": "2026-12-24T22:48:33.361991+00:00",
+   "titulo": "Você não delega. Você larga.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhWT51ThvI6/",
+   "views": 3,
+   "reach": 2,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 1.9
+  },
+  {
+   "id": "18084185993756892",
+   "tema": "primeiro-quem",
+   "arquivo": "004-primeiro-quem.mp4",
+   "postado_em": "2026-12-25T00:43:02.009841+00:00",
+   "titulo": "Quem tá no seu ônibus?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhWhAgqAghX/",
    "views": 0,
    "reach": 0,
    "saved": 0,
@@ -94,7 +124,7 @@
    "comentarios": 9,
    "link": "https://www.instagram.com/reel/Dg8ULwFMdhN/",
    "views": 760,
-   "reach": 444,
+   "reach": 445,
    "saved": 0,
    "shares": 0,
    "assistido_s": 8.4
@@ -106,7 +136,7 @@
    "curtidas": 80,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DglKN6IsOr8/",
-   "views": 2016,
+   "views": 2017,
    "reach": 1446,
    "saved": 6,
    "shares": 17,
@@ -1190,19 +1220,6 @@
    "saved": 0,
    "shares": 0,
    "assistido_s": 17.2
-  },
-  {
-   "id": "18226757698281619",
-   "postado_em": "2024-05-03T22:57:52+0000",
-   "titulo": "Assim como a vida imita a arte algumas decisões nossas durante o dia a dia podem refletir ",
-   "curtidas": 222,
-   "comentarios": 6,
-   "link": "https://www.instagram.com/reel/C6hhhmisIyn/",
-   "views": 3660,
-   "reach": 24,
-   "saved": 10,
-   "shares": 0,
-   "assistido_s": 14.7
   }
  ]
 }
