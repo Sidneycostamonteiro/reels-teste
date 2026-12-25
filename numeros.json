@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-25T09:07:01+00:00",
+ "atualizado": "2026-12-25T13:16:29+00:00",
  "ve_visualizacoes": true,
  "limite": {
-  "quota_usage": 7,
+  "quota_usage": 8,
   "config": {
    "quota_total": 100,
    "quota_duration": 86400
@@ -30,14 +30,14 @@
    "arquivo": "h-historia-almoxarifado.mp4",
    "postado_em": "2026-12-24T16:01:07.019174+00:00",
    "titulo": "Do almoxarifado a sucessor: tudo tem um início.",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhVlRz1x6vR/",
-   "views": 16,
-   "reach": 16,
-   "saved": 0,
+   "views": 19,
+   "reach": 17,
+   "saved": 1,
    "shares": 0,
-   "assistido_s": 3.5
+   "assistido_s": 3.8
   },
   {
    "id": "18132606365511733",
@@ -78,11 +78,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhWJCt3CyUj/",
-   "views": 24,
-   "reach": 21,
+   "views": 47,
+   "reach": 44,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 4.7
+   "assistido_s": 4.1
   },
   {
    "id": "18028794455939598",
@@ -108,11 +108,26 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhWhAgqAghX/",
-   "views": 18,
-   "reach": 14,
+   "views": 19,
+   "reach": 15,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 3.4
+   "assistido_s": 3.3
+  },
+  {
+   "id": "18357228550284191",
+   "tema": "lucro",
+   "arquivo": "005-lucro.mp4",
+   "postado_em": "2026-12-25T12:55:06.869073+00:00",
+   "titulo": "Vende muito e não sobra?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhX0yPNzsQk/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
   }
  ],
  "antigos": [
@@ -240,8 +255,8 @@
    "curtidas": 16,
    "comentarios": 3,
    "link": "https://www.instagram.com/reel/Df2yzKsMOYE/",
-   "views": 635,
-   "reach": 380,
+   "views": 637,
+   "reach": 381,
    "saved": 1,
    "shares": 2,
    "assistido_s": 5.3
@@ -254,7 +269,7 @@
    "comentarios": 5,
    "link": "https://www.instagram.com/reel/DfxqTMqsJnE/",
    "views": 1398,
-   "reach": 923,
+   "reach": 925,
    "saved": 1,
    "shares": 6,
    "assistido_s": 3.6
@@ -266,8 +281,8 @@
    "curtidas": 16,
    "comentarios": 2,
    "link": "https://www.instagram.com/reel/DfsgryrM9Bx/",
-   "views": 574,
-   "reach": 420,
+   "views": 575,
+   "reach": 422,
    "saved": 1,
    "shares": 2,
    "assistido_s": 10.7
@@ -279,8 +294,8 @@
    "curtidas": 31,
    "comentarios": 7,
    "link": "https://www.instagram.com/reel/DfnaAdPuLXD/",
-   "views": 1276,
-   "reach": 831,
+   "views": 1277,
+   "reach": 832,
    "saved": 4,
    "shares": 4,
    "assistido_s": 5.8
@@ -1207,19 +1222,6 @@
    "saved": 5,
    "shares": 0,
    "assistido_s": 10.9
-  },
-  {
-   "id": "18047340457673967",
-   "postado_em": "2024-05-12T00:01:32+0000",
-   "titulo": "",
-   "curtidas": 40,
-   "comentarios": 3,
-   "link": "https://www.instagram.com/reel/C62Pibssp8a/",
-   "views": 1343,
-   "reach": 31,
-   "saved": 0,
-   "shares": 0,
-   "assistido_s": 17.2
   }
  ]
 }
