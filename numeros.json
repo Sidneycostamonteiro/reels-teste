@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T13:16:29+00:00",
+ "atualizado": "2026-12-25T16:59:59+00:00",
  "ve_visualizacoes": true,
  "limite": {
   "quota_usage": 8,
@@ -34,10 +34,10 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhVlRz1x6vR/",
    "views": 19,
-   "reach": 17,
+   "reach": 18,
    "saved": 1,
    "shares": 0,
-   "assistido_s": 3.8
+   "assistido_s": 3.7
   },
   {
    "id": "18132606365511733",
@@ -63,11 +63,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhV9HTcBa1w/",
-   "views": 9,
-   "reach": 9,
+   "views": 10,
+   "reach": 10,
    "saved": 1,
    "shares": 0,
-   "assistido_s": 3.6
+   "assistido_s": 3.3
   },
   {
    "id": "18079355939668362",
@@ -78,11 +78,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhWJCt3CyUj/",
-   "views": 47,
-   "reach": 44,
+   "views": 61,
+   "reach": 57,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 4.1
+   "assistido_s": 4.2
   },
   {
    "id": "18028794455939598",
@@ -128,6 +128,36 @@
    "saved": 0,
    "shares": 0,
    "assistido_s": 0.0
+  },
+  {
+   "id": "18133820311894732",
+   "tema": "exemplo",
+   "arquivo": "006-exemplo.mp4",
+   "postado_em": "2026-12-25T14:26:41.475354+00:00",
+   "titulo": "Sua equipe é o seu espelho.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhX_QfxzDsU/",
+   "views": 2,
+   "reach": 2,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 3.3
+  },
+  {
+   "id": "18091534631709257",
+   "tema": "nunca-sobra",
+   "arquivo": "007-nunca-sobra.mp4",
+   "postado_em": "2026-12-25T15:56:46.784547+00:00",
+   "titulo": "Você paga as contas primeiro? Por isso nunca sobra.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhYJk2eRE4m/",
+   "views": 10,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 17.7
   }
  ],
  "antigos": [
@@ -138,7 +168,7 @@
    "curtidas": 30,
    "comentarios": 9,
    "link": "https://www.instagram.com/reel/Dg8ULwFMdhN/",
-   "views": 762,
+   "views": 763,
    "reach": 446,
    "saved": 0,
    "shares": 0,
@@ -1196,32 +1226,6 @@
    "saved": 6,
    "shares": 0,
    "assistido_s": 12.1
-  },
-  {
-   "id": "18049721785733832",
-   "postado_em": "2024-06-13T19:08:13+0000",
-   "titulo": "Nosso primeiro dia dos namorados 💘 ",
-   "curtidas": 197,
-   "comentarios": 12,
-   "link": "https://www.instagram.com/reel/C8KrvJPPdV9/",
-   "views": 7651,
-   "reach": 445,
-   "saved": 4,
-   "shares": 0,
-   "assistido_s": 14.9
-  },
-  {
-   "id": "17851704012182787",
-   "postado_em": "2024-06-12T12:30:00+0000",
-   "titulo": "18. Então declarou Yahweh, o SENHOR: “Não é bom que o ser humano viva sem a companhia de u",
-   "curtidas": 136,
-   "comentarios": 19,
-   "link": "https://www.instagram.com/reel/C8HZ-hHuATK/",
-   "views": 3987,
-   "reach": 33,
-   "saved": 5,
-   "shares": 0,
-   "assistido_s": 10.9
   }
  ]
 }
