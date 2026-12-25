@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T16:59:59+00:00",
+ "atualizado": "2026-12-25T20:57:10+00:00",
  "ve_visualizacoes": true,
  "limite": {
   "quota_usage": 8,
@@ -33,11 +33,11 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhVlRz1x6vR/",
-   "views": 19,
+   "views": 20,
    "reach": 18,
    "saved": 1,
    "shares": 0,
-   "assistido_s": 3.7
+   "assistido_s": 3.9
   },
   {
    "id": "18132606365511733",
@@ -63,11 +63,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhV9HTcBa1w/",
-   "views": 10,
-   "reach": 10,
+   "views": 11,
+   "reach": 11,
    "saved": 1,
    "shares": 0,
-   "assistido_s": 3.3
+   "assistido_s": 3.1
   },
   {
    "id": "18079355939668362",
@@ -78,11 +78,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhWJCt3CyUj/",
-   "views": 61,
-   "reach": 57,
+   "views": 110,
+   "reach": 103,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 4.2
+   "assistido_s": 4.3
   },
   {
    "id": "18028794455939598",
@@ -108,11 +108,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhWhAgqAghX/",
-   "views": 19,
-   "reach": 15,
+   "views": 20,
+   "reach": 16,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 3.3
+   "assistido_s": 3.1
   },
   {
    "id": "18357228550284191",
@@ -123,11 +123,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhX0yPNzsQk/",
-   "views": 0,
-   "reach": 0,
+   "views": 3,
+   "reach": 2,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 0.0
+   "assistido_s": 1.2
   },
   {
    "id": "18133820311894732",
@@ -138,11 +138,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhX_QfxzDsU/",
-   "views": 2,
-   "reach": 2,
+   "views": 3,
+   "reach": 3,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 3.3
+   "assistido_s": 2.5
   },
   {
    "id": "18091534631709257",
@@ -153,11 +153,41 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhYJk2eRE4m/",
-   "views": 10,
-   "reach": 1,
+   "views": 15,
+   "reach": 12,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 17.7
+   "assistido_s": 6.0
+  },
+  {
+   "id": "18198842464406013",
+   "tema": "feedback",
+   "arquivo": "008-feedback.mp4",
+   "postado_em": "2026-12-25T17:30:43.433552+00:00",
+   "titulo": "Feedback dado uma semana depois é fofoca atrasada.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhYUU2Gv6tF/",
+   "views": 9,
+   "reach": 8,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 2.0
+  },
+  {
+   "id": "18039179234884764",
+   "tema": "culpa-dos-outros",
+   "arquivo": "009-culpa-dos-outros.mp4",
+   "postado_em": "2026-12-25T19:29:30.780864+00:00",
+   "titulo": "Enquanto o problema forem os outros, a solução também vai ser.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhYh7QAz_-2/",
+   "views": 19,
+   "reach": 15,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 2.6
   }
  ],
  "antigos": [
@@ -480,8 +510,8 @@
    "curtidas": 79,
    "comentarios": 15,
    "link": "https://www.instagram.com/reel/Deh1rMssBnR/",
-   "views": 2037,
-   "reach": 1260,
+   "views": 2038,
+   "reach": 1262,
    "saved": 2,
    "shares": 178,
    "assistido_s": 13.0
@@ -949,7 +979,7 @@
    "comentarios": 2,
    "link": "https://www.instagram.com/reel/DYN9dmAhxCf/",
    "views": 1087,
-   "reach": 654,
+   "reach": 656,
    "saved": 2,
    "shares": 5,
    "assistido_s": 8.7
@@ -961,8 +991,8 @@
    "curtidas": 31,
    "comentarios": 2,
    "link": "https://www.instagram.com/reel/DYIpEgcBK-h/",
-   "views": 720,
-   "reach": 557,
+   "views": 721,
+   "reach": 559,
    "saved": 2,
    "shares": 3,
    "assistido_s": 8.4
@@ -1143,7 +1173,7 @@
    "curtidas": 532,
    "comentarios": 54,
    "link": "https://www.instagram.com/reel/DPoTQHKkSNm/",
-   "views": 16046,
+   "views": 16047,
    "reach": 9221,
    "saved": 18,
    "shares": 40,
@@ -1200,32 +1230,6 @@
    "saved": 1,
    "shares": 1,
    "assistido_s": 11.7
-  },
-  {
-   "id": "18033368678070027",
-   "postado_em": "2024-06-18T15:06:21+0000",
-   "titulo": "Enfim o como mais esperado ❤️‍🔥",
-   "curtidas": 460,
-   "comentarios": 76,
-   "link": "https://www.instagram.com/reel/C8XISissapL/",
-   "views": 9491,
-   "reach": 70,
-   "saved": 31,
-   "shares": 0,
-   "assistido_s": 51.9
-  },
-  {
-   "id": "18016529081129116",
-   "postado_em": "2024-06-16T21:33:11+0000",
-   "titulo": "Eis que fomos treinar a valsa do casamento  e isso aconteceu",
-   "curtidas": 304,
-   "comentarios": 34,
-   "link": "https://www.instagram.com/reel/C8SqnbZuh-_/",
-   "views": 8673,
-   "reach": 51,
-   "saved": 6,
-   "shares": 0,
-   "assistido_s": 12.1
   }
  ]
 }
