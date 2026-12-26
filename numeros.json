@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T08:59:42+00:00",
+ "atualizado": "2026-12-26T13:12:47+00:00",
  "ve_visualizacoes": true,
  "limite": {
   "quota_usage": 8,
@@ -138,11 +138,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhX_QfxzDsU/",
-   "views": 3,
-   "reach": 3,
+   "views": 4,
+   "reach": 4,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 2.5
+   "assistido_s": 2.2
   },
   {
    "id": "18091534631709257",
@@ -168,11 +168,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhYUU2Gv6tF/",
-   "views": 37,
-   "reach": 36,
+   "views": 50,
+   "reach": 47,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 2.6
+   "assistido_s": 3.1
   },
   {
    "id": "18039179234884764",
@@ -183,8 +183,8 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhYh7QAz_-2/",
-   "views": 41,
-   "reach": 38,
+   "views": 42,
+   "reach": 39,
    "saved": 0,
    "shares": 0,
    "assistido_s": 2.8
@@ -198,11 +198,11 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhYtcLNvFAb/",
-   "views": 78,
-   "reach": 73,
+   "views": 81,
+   "reach": 76,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 2.9
+   "assistido_s": 2.8
   },
   {
    "id": "18086949155363706",
@@ -213,11 +213,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhY4OeVsdqw/",
-   "views": 1,
-   "reach": 0,
+   "views": 3,
+   "reach": 2,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 13.6
+   "assistido_s": 5.5
   },
   {
    "id": "17922397164513696",
@@ -233,6 +233,21 @@
    "saved": 0,
    "shares": 0,
    "assistido_s": 3.5
+  },
+  {
+   "id": "18118620995165598",
+   "tema": "decisao-adiada",
+   "arquivo": "013-decisao-adiada.mp4",
+   "postado_em": "2026-12-26T12:51:30.274387+00:00",
+   "titulo": "A decisão que você está adiando já está te custando dinheiro.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhaZIqHI-so/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
   }
  ],
  "antigos": [
@@ -1236,19 +1251,6 @@
    "saved": 2,
    "shares": 2,
    "assistido_s": 23.1
-  },
-  {
-   "id": "18018370568711437",
-   "postado_em": "2025-06-09T22:24:02+0000",
-   "titulo": "LIVE com a psicóloga @psicologa.deboratavares",
-   "curtidas": 35,
-   "comentarios": 11,
-   "link": "https://www.instagram.com/reel/DKslmK4soTG/",
-   "views": 971,
-   "reach": 687,
-   "saved": 2,
-   "shares": 0,
-   "assistido_s": 23.5
   }
  ]
 }
