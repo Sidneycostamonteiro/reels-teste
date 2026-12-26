@@ -1,14 +1,7 @@
 name: Postar Reel de teste
 on:
-  schedule:            # horarios em UTC; Brasilia = UTC-3 (8 por dia, das 9h07 as 20h57)
-    - cron: "7 12 * * *"
-    - cron: "43 13 * * *"
-    - cron: "19 15 * * *"
-    - cron: "3 17 * * *"
-    - cron: "47 18 * * *"
-    - cron: "31 20 * * *"
-    - cron: "13 22 * * *"
-    - cron: "57 23 * * *"
+  schedule:            # 16 por dia, das 7h17 as 22h17 de Brasilia (UTC-3)
+    - cron: "17 0,1,10-23 * * *"
   workflow_dispatch:
 permissions:
   contents: write
