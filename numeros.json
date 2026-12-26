@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T20:57:10+00:00",
+ "atualizado": "2026-12-26T01:27:10+00:00",
  "ve_visualizacoes": true,
  "limite": {
   "quota_usage": 8,
@@ -93,11 +93,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhWT51ThvI6/",
-   "views": 4,
-   "reach": 3,
+   "views": 5,
+   "reach": 4,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 1.9
+   "assistido_s": 2.7
   },
   {
    "id": "18084185993756892",
@@ -108,11 +108,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhWhAgqAghX/",
-   "views": 20,
-   "reach": 16,
+   "views": 21,
+   "reach": 17,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 3.1
+   "assistido_s": 3.0
   },
   {
    "id": "18357228550284191",
@@ -153,11 +153,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhYJk2eRE4m/",
-   "views": 15,
-   "reach": 12,
+   "views": 16,
+   "reach": 13,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 6.0
+   "assistido_s": 6.4
   },
   {
    "id": "18198842464406013",
@@ -168,11 +168,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhYUU2Gv6tF/",
-   "views": 9,
-   "reach": 8,
+   "views": 14,
+   "reach": 14,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 2.0
+   "assistido_s": 1.6
   },
   {
    "id": "18039179234884764",
@@ -183,11 +183,56 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhYh7QAz_-2/",
-   "views": 19,
-   "reach": 15,
+   "views": 33,
+   "reach": 30,
    "saved": 0,
    "shares": 0,
    "assistido_s": 2.6
+  },
+  {
+   "id": "18590774812076789",
+   "tema": "time-ou-bando",
+   "arquivo": "010-time-ou-bando.mp4",
+   "postado_em": "2026-12-25T21:10:11.158041+00:00",
+   "titulo": "Você lidera um time ou um bando?",
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhYtcLNvFAb/",
+   "views": 75,
+   "reach": 70,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 2.8
+  },
+  {
+   "id": "18086949155363706",
+   "tema": "quinze-dias-fora",
+   "arquivo": "011-quinze-dias-fora.mp4",
+   "postado_em": "2026-12-25T22:44:25.749982+00:00",
+   "titulo": "Se você saísse 15 dias, sua empresa andaria?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhY4OeVsdqw/",
+   "views": 1,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 13.6
+  },
+  {
+   "id": "17922397164513696",
+   "tema": "aumento-sumiu",
+   "arquivo": "012-aumento-sumiu.mp4",
+   "postado_em": "2026-12-26T00:42:56.853066+00:00",
+   "titulo": "Seu aumento já foi gasto antes de cair.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhZFymfBou-/",
+   "views": 1,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.7
   }
  ],
  "antigos": [
@@ -199,7 +244,7 @@
    "comentarios": 9,
    "link": "https://www.instagram.com/reel/Dg8ULwFMdhN/",
    "views": 763,
-   "reach": 446,
+   "reach": 448,
    "saved": 0,
    "shares": 0,
    "assistido_s": 8.4
@@ -211,7 +256,7 @@
    "curtidas": 80,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DglKN6IsOr8/",
-   "views": 2020,
+   "views": 2021,
    "reach": 1446,
    "saved": 6,
    "shares": 17,
@@ -225,7 +270,7 @@
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/Dgf-VJrMHSR/",
    "views": 688,
-   "reach": 503,
+   "reach": 504,
    "saved": 1,
    "shares": 4,
    "assistido_s": 7.0
@@ -510,11 +555,11 @@
    "curtidas": 79,
    "comentarios": 15,
    "link": "https://www.instagram.com/reel/Deh1rMssBnR/",
-   "views": 2038,
-   "reach": 1262,
+   "views": 2040,
+   "reach": 1264,
    "saved": 2,
    "shares": 178,
-   "assistido_s": 13.0
+   "assistido_s": 12.9
   },
   {
    "id": "18121550215988643",
@@ -1173,7 +1218,7 @@
    "curtidas": 532,
    "comentarios": 54,
    "link": "https://www.instagram.com/reel/DPoTQHKkSNm/",
-   "views": 16047,
+   "views": 16049,
    "reach": 9221,
    "saved": 18,
    "shares": 40,
@@ -1204,32 +1249,6 @@
    "saved": 2,
    "shares": 0,
    "assistido_s": 23.5
-  },
-  {
-   "id": "18128605294425030",
-   "postado_em": "2025-05-12T22:34:19+0000",
-   "titulo": "Live com Dr italo Melo!",
-   "curtidas": 47,
-   "comentarios": 5,
-   "link": "https://www.instagram.com/reel/DJkghQYME05/",
-   "views": 1632,
-   "reach": 1267,
-   "saved": 2,
-   "shares": 2,
-   "assistido_s": 13.1
-  },
-  {
-   "id": "18012848060334090",
-   "postado_em": "2024-09-03T14:52:50+0000",
-   "titulo": "1 mês do nosso eu concordo",
-   "curtidas": 92,
-   "comentarios": 9,
-   "link": "https://www.instagram.com/reel/C_dXvs7MeUK/",
-   "views": 1906,
-   "reach": 53,
-   "saved": 1,
-   "shares": 1,
-   "assistido_s": 11.7
   }
  ]
 }
