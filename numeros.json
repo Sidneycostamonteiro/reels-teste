@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-26T16:56:11+00:00",
+ "atualizado": "2026-12-26T20:54:46+00:00",
  "ve_visualizacoes": true,
  "limite": {
-  "quota_usage": 10,
+  "quota_usage": 12,
   "config": {
    "quota_total": 100,
    "quota_duration": 86400
@@ -153,11 +153,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhYJk2eRE4m/",
-   "views": 26,
-   "reach": 18,
+   "views": 27,
+   "reach": 19,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 11.6
+   "assistido_s": 10.9
   },
   {
    "id": "18198842464406013",
@@ -168,8 +168,8 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhYUU2Gv6tF/",
-   "views": 59,
-   "reach": 58,
+   "views": 61,
+   "reach": 60,
    "saved": 0,
    "shares": 0,
    "assistido_s": 2.7
@@ -184,7 +184,7 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhYh7QAz_-2/",
    "views": 43,
-   "reach": 39,
+   "reach": 40,
    "saved": 0,
    "shares": 0,
    "assistido_s": 2.8
@@ -198,8 +198,8 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhYtcLNvFAb/",
-   "views": 84,
-   "reach": 78,
+   "views": 85,
+   "reach": 79,
    "saved": 0,
    "shares": 0,
    "assistido_s": 2.9
@@ -228,11 +228,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhZFymfBou-/",
-   "views": 38,
-   "reach": 34,
+   "views": 39,
+   "reach": 35,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 3.2
+   "assistido_s": 3.1
   },
   {
    "id": "18118620995165598",
@@ -258,11 +258,11 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhainiAh9nq/",
-   "views": 26,
-   "reach": 22,
-   "saved": 0,
+   "views": 61,
+   "reach": 51,
+   "saved": 1,
    "shares": 0,
-   "assistido_s": 3.3
+   "assistido_s": 5.0
   },
   {
    "id": "18210787921353160",
@@ -288,11 +288,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhatF_cNJR-/",
-   "views": 20,
-   "reach": 10,
+   "views": 51,
+   "reach": 42,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 6.6
+   "assistido_s": 5.1
   },
   {
    "id": "18120667523128822",
@@ -303,6 +303,66 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dha0aIgyj2k/",
+   "views": 5,
+   "reach": 4,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 1.3
+  },
+  {
+   "id": "17982762410932550",
+   "tema": "vergonha-do-comeco",
+   "arquivo": "021-vergonha-do-comeco-v1.mp4",
+   "postado_em": "2026-12-26T17:44:17.717266+00:00",
+   "titulo": "Ninguém começa grande. Mas muita gente desiste por ter vergonha de ser pequeno.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dha6rNehgxF/",
+   "views": 1,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 1.7
+  },
+  {
+   "id": "17967461703000600",
+   "tema": "com-quem-voce-anda",
+   "arquivo": "022-com-quem-voce-anda-v1.mp4",
+   "postado_em": "2026-12-26T18:56:17.813661+00:00",
+   "titulo": "Quem tá do seu lado puxa o seu teto pra cima ou pra baixo.",
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhbC6hMg49f/",
+   "views": 23,
+   "reach": 20,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 3.1
+  },
+  {
+   "id": "18123627994968367",
+   "tema": "resposta-pronta",
+   "arquivo": "023-resposta-pronta-v1.mp4",
+   "postado_em": "2026-12-26T19:47:04.333475+00:00",
+   "titulo": "Toda resposta pronta que você dá ensina o time a não pensar.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhbIvOzP1QR/",
+   "views": 3,
+   "reach": 2,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 1.3
+  },
+  {
+   "id": "18511738027099713",
+   "tema": "personagem",
+   "arquivo": "024-personagem-v1.mp4",
+   "postado_em": "2026-12-26T20:48:10.224250+00:00",
+   "titulo": "Você não é assim. Você aprendeu a ser assim.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhbPu31NlRH/",
    "views": 0,
    "reach": 0,
    "saved": 0,
@@ -1220,58 +1280,6 @@
    "saved": 0,
    "shares": 4,
    "assistido_s": 7.0
-  },
-  {
-   "id": "17913067854270564",
-   "postado_em": "2026-01-10T00:11:36+0000",
-   "titulo": "Qual o ritmo de 2026 ",
-   "curtidas": 42,
-   "comentarios": 3,
-   "link": "https://www.instagram.com/reel/DTTzoRtkT-5/",
-   "views": 996,
-   "reach": 592,
-   "saved": 0,
-   "shares": 0,
-   "assistido_s": 10.9
-  },
-  {
-   "id": "18556565821053949",
-   "postado_em": "2026-01-06T17:00:39+0000",
-   "titulo": "Verdade desconfortável",
-   "curtidas": 3,
-   "comentarios": 1,
-   "link": "https://www.instagram.com/reel/DTLUGMekXMS/",
-   "views": 379,
-   "reach": 331,
-   "saved": 0,
-   "shares": 0,
-   "assistido_s": 4.1
-  },
-  {
-   "id": "17872288866447145",
-   "postado_em": "2025-10-31T02:50:51+0000",
-   "titulo": "E enfim nossos 11 meses, te amo meu amor, que Deus possa cuidar do nosso amor a cada segun",
-   "curtidas": 57,
-   "comentarios": 14,
-   "link": "https://www.instagram.com/reel/DQdRz2VEawt/",
-   "views": 1360,
-   "reach": 809,
-   "saved": 1,
-   "shares": 0,
-   "assistido_s": 12.9
-  },
-  {
-   "id": "18060998009399649",
-   "postado_em": "2025-10-26T16:48:13+0000",
-   "titulo": "Uma surpresa de amor faz com que o amor se reforce",
-   "curtidas": 222,
-   "comentarios": 19,
-   "link": "https://www.instagram.com/reel/DQR5g-MkUUq/",
-   "views": 5320,
-   "reach": 2328,
-   "saved": 1,
-   "shares": 7,
-   "assistido_s": 20.3
   }
  ]
 }
