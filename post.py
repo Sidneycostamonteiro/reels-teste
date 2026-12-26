@@ -81,6 +81,7 @@ def main():
     sh("gh", "release", "upload", "fila", nome, "--clobber")
     try:
         cont = api("POST", f"{ig}/media", media_type="REELS", caption=item["legenda"], share_to_feed="false",
+                   is_ai_generated="true",   # rotulo "Informacoes sobre IA" (pedido do Sid em 26/12)
                    video_url=f"https://github.com/{REPO}/releases/download/fila/{nome}",
                    trial_params=json.dumps({"graduation_strategy": "MANUAL"}))["id"]
         for _ in range(40):
