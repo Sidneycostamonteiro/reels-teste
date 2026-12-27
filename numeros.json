@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-27T01:26:51+00:00",
+ "atualizado": "2026-12-27T05:08:15+00:00",
  "ve_visualizacoes": true,
  "limite": {
-  "quota_usage": 13,
+  "quota_usage": 14,
   "config": {
    "quota_total": 100,
    "quota_duration": 86400
@@ -243,11 +243,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhaZIqHI-so/",
-   "views": 4,
-   "reach": 3,
+   "views": 8,
+   "reach": 6,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 4.7
+   "assistido_s": 3.6
   },
   {
    "id": "18159913381550467",
@@ -258,11 +258,11 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhainiAh9nq/",
-   "views": 116,
-   "reach": 99,
+   "views": 118,
+   "reach": 105,
    "saved": 1,
    "shares": 0,
-   "assistido_s": 4.7
+   "assistido_s": 4.6
   },
   {
    "id": "18210787921353160",
@@ -273,11 +273,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhamgfzhJCs/",
-   "views": 13,
-   "reach": 10,
+   "views": 55,
+   "reach": 44,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 5.3
+   "assistido_s": 4.1
   },
   {
    "id": "17957297445053671",
@@ -288,11 +288,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhatF_cNJR-/",
-   "views": 62,
-   "reach": 53,
+   "views": 74,
+   "reach": 66,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 5.4
+   "assistido_s": 4.7
   },
   {
    "id": "18120667523128822",
@@ -303,11 +303,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dha0aIgyj2k/",
-   "views": 5,
-   "reach": 4,
+   "views": 8,
+   "reach": 6,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 1.3
+   "assistido_s": 7.1
   },
   {
    "id": "17982762410932550",
@@ -318,11 +318,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dha6rNehgxF/",
-   "views": 3,
-   "reach": 3,
+   "views": 5,
+   "reach": 5,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 1.9
+   "assistido_s": 1.5
   },
   {
    "id": "17967461703000600",
@@ -333,11 +333,11 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhbC6hMg49f/",
-   "views": 29,
-   "reach": 27,
+   "views": 40,
+   "reach": 38,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 2.9
+   "assistido_s": 3.1
   },
   {
    "id": "18123627994968367",
@@ -348,11 +348,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhbIvOzP1QR/",
-   "views": 7,
-   "reach": 5,
+   "views": 8,
+   "reach": 6,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 2.1
+   "assistido_s": 2.2
   },
   {
    "id": "18511738027099713",
@@ -408,11 +408,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhbjzn4uWkd/",
-   "views": 22,
-   "reach": 19,
+   "views": 55,
+   "reach": 44,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 4.0
+   "assistido_s": 4.8
   },
   {
    "id": "18667859527029404",
@@ -423,11 +423,26 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhbucfLBi-w/",
-   "views": 0,
-   "reach": 0,
+   "views": 29,
+   "reach": 27,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 0.0
+   "assistido_s": 3.1
+  },
+  {
+   "id": "18137745124686138",
+   "tema": "vergonha-do-comeco",
+   "arquivo": "029-vergonha-do-comeco-v2.mp4",
+   "postado_em": "2026-12-27T02:10:34.405935+00:00",
+   "titulo": "Você não tá atrasado. Tá no começo.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dhb0mL5IIza/",
+   "views": 63,
+   "reach": 53,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 4.3
   }
  ],
  "antigos": [
@@ -438,8 +453,8 @@
    "curtidas": 30,
    "comentarios": 9,
    "link": "https://www.instagram.com/reel/Dg8ULwFMdhN/",
-   "views": 766,
-   "reach": 453,
+   "views": 768,
+   "reach": 454,
    "saved": 0,
    "shares": 0,
    "assistido_s": 8.4
@@ -451,7 +466,7 @@
    "curtidas": 80,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DglKN6IsOr8/",
-   "views": 2028,
+   "views": 2030,
    "reach": 1448,
    "saved": 6,
    "shares": 17,
@@ -464,8 +479,8 @@
    "curtidas": 19,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/Dgf-VJrMHSR/",
-   "views": 690,
-   "reach": 506,
+   "views": 692,
+   "reach": 507,
    "saved": 1,
    "shares": 4,
    "assistido_s": 7.0
@@ -477,8 +492,8 @@
    "curtidas": 19,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DgVsTOOMc3v/",
-   "views": 487,
-   "reach": 335,
+   "views": 488,
+   "reach": 336,
    "saved": 0,
    "shares": 1,
    "assistido_s": 8.1
@@ -491,7 +506,7 @@
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DgQis_EstLp/",
    "views": 839,
-   "reach": 546,
+   "reach": 547,
    "saved": 1,
    "shares": 6,
    "assistido_s": 4.6
@@ -1301,19 +1316,6 @@
    "saved": 1,
    "shares": 3,
    "assistido_s": 10.9
-  },
-  {
-   "id": "18191712460366702",
-   "postado_em": "2026-04-13T21:15:10+0000",
-   "titulo": "Cansado da rotina e sonhando com a vida que você merece? 💭",
-   "curtidas": 64,
-   "comentarios": 14,
-   "link": "https://www.instagram.com/reel/DXFio96hEVY/",
-   "views": 1994,
-   "reach": 1171,
-   "saved": 1,
-   "shares": 17,
-   "assistido_s": 10.1
   }
  ]
 }
