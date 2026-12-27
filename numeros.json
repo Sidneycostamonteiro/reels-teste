@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-27T13:14:55+00:00",
+ "atualizado": "2026-12-27T16:55:57+00:00",
  "ve_visualizacoes": true,
  "limite": {
-  "quota_usage": 16,
+  "quota_usage": 14,
   "config": {
    "quota_total": 100,
    "quota_duration": 86400
@@ -273,8 +273,8 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhamgfzhJCs/",
-   "views": 69,
-   "reach": 63,
+   "views": 76,
+   "reach": 68,
    "saved": 0,
    "shares": 0,
    "assistido_s": 4.0
@@ -303,11 +303,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dha0aIgyj2k/",
-   "views": 8,
-   "reach": 6,
+   "views": 9,
+   "reach": 7,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 7.1
+   "assistido_s": 6.3
   },
   {
    "id": "17982762410932550",
@@ -333,8 +333,8 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhbC6hMg49f/",
-   "views": 44,
-   "reach": 41,
+   "views": 45,
+   "reach": 42,
    "saved": 0,
    "shares": 0,
    "assistido_s": 2.9
@@ -348,11 +348,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhbIvOzP1QR/",
-   "views": 9,
-   "reach": 7,
+   "views": 10,
+   "reach": 8,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 2.4
+   "assistido_s": 2.2
   },
   {
    "id": "18511738027099713",
@@ -363,11 +363,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhbPu31NlRH/",
-   "views": 0,
-   "reach": 0,
+   "views": 10,
+   "reach": 7,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 0.0
+   "assistido_s": 7.7
   },
   {
    "id": "18109958879561835",
@@ -393,11 +393,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhbdMSvBRkv/",
-   "views": 4,
-   "reach": 4,
+   "views": 6,
+   "reach": 6,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 1.9
+   "assistido_s": 5.1
   },
   {
    "id": "18126304961067901",
@@ -424,10 +424,10 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhbucfLBi-w/",
    "views": 33,
-   "reach": 30,
+   "reach": 31,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 3.0
+   "assistido_s": 2.9
   },
   {
    "id": "18137745124686138",
@@ -438,8 +438,8 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhb0mL5IIza/",
-   "views": 98,
-   "reach": 92,
+   "views": 99,
+   "reach": 93,
    "saved": 0,
    "shares": 0,
    "assistido_s": 4.0
@@ -453,11 +453,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhcv3RcBlsK/",
-   "views": 6,
-   "reach": 4,
+   "views": 8,
+   "reach": 6,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 4.7
+   "assistido_s": 4.0
   },
   {
    "id": "18138370954740330",
@@ -468,11 +468,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhc25TmS3qg/",
-   "views": 0,
-   "reach": 0,
+   "views": 4,
+   "reach": 3,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 0.0
+   "assistido_s": 0.9
   },
   {
    "id": "18158947165533259",
@@ -483,11 +483,41 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhc_Rzhs164/",
+   "views": 19,
+   "reach": 15,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 2.7
+  },
+  {
+   "id": "18124913645050156",
+   "tema": "parar-de",
+   "arquivo": "033-parar-de-v2.mp4",
+   "postado_em": "2026-12-27T13:55:47.590650+00:00",
+   "titulo": "Sua meta morre em fevereiro? Talvez nunca tenha sido meta.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhdFTqaAf12/",
    "views": 0,
    "reach": 0,
    "saved": 0,
    "shares": 0,
    "assistido_s": 0.0
+  },
+  {
+   "id": "18100382972183404",
+   "tema": "elogio-em-casa",
+   "arquivo": "034-elogio-em-casa-v2.mp4",
+   "postado_em": "2026-12-27T14:47:22.388042+00:00",
+   "titulo": "Quando foi o último elogio sincero que você fez em casa?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhdLN2LBxmp/",
+   "views": 6,
+   "reach": 5,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 1.1
   }
  ],
  "antigos": [
@@ -1296,32 +1326,6 @@
    "saved": 2,
    "shares": 3,
    "assistido_s": 8.4
-  },
-  {
-   "id": "18229032922309675",
-   "postado_em": "2026-05-06T22:20:02+0000",
-   "titulo": "Gentileza ou bondade: qual define você?",
-   "curtidas": 33,
-   "comentarios": 2,
-   "link": "https://www.instagram.com/reel/DYA4V8nBnoo/",
-   "views": 860,
-   "reach": 643,
-   "saved": 1,
-   "shares": 5,
-   "assistido_s": 8.5
-  },
-  {
-   "id": "18118405120640490",
-   "postado_em": "2026-04-25T22:15:02+0000",
-   "titulo": "Mesmo com sucesso, você se sente perdido?",
-   "curtidas": 25,
-   "comentarios": 4,
-   "link": "https://www.instagram.com/reel/DXkjFHMBMCN/",
-   "views": 977,
-   "reach": 628,
-   "saved": 0,
-   "shares": 1,
-   "assistido_s": 4.1
   }
  ]
 }
