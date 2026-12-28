@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-28T15:41:38+00:00",
+ "atualizado": "2026-12-28T17:12:31+00:00",
  "ve_visualizacoes": true,
  "limite": {
-  "quota_usage": 1,
+  "quota_usage": 3,
   "config": {
    "quota_total": 100,
    "quota_duration": 86400
@@ -528,7 +528,37 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhfxlH7Nob9/",
-   "views": 1,
+   "views": 8,
+   "reach": 6,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 6.3
+  },
+  {
+   "id": "18031664327868611",
+   "tema": "ninguem-me-ajuda",
+   "arquivo": "036-ninguem-me-ajuda-v2.mp4",
+   "postado_em": "2026-12-28T16:00:20.307100+00:00",
+   "titulo": "Ninguém te ajuda, ou você nunca pediu?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dhf4XKJR9rh/",
+   "views": 2,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.4
+  },
+  {
+   "id": "18113965553205628",
+   "tema": "melhor-esquecido",
+   "arquivo": "037-melhor-esquecido-v1.mp4",
+   "postado_em": "2026-12-28T17:03:08.748812+00:00",
+   "titulo": "Seu melhor funcionário não reclama. Ele só vai embora.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dhf_jj0hG0w/",
+   "views": 0,
    "reach": 0,
    "saved": 0,
    "shares": 0,
@@ -1302,32 +1332,6 @@
    "saved": 0,
    "shares": 21,
    "assistido_s": 6.3
-  },
-  {
-   "id": "18081897227545903",
-   "postado_em": "2026-05-13T23:42:40+0000",
-   "titulo": "Sabe aquela sensação de que nada avança? 😟 É justamente aí que sua virada pode estar!",
-   "curtidas": 71,
-   "comentarios": 7,
-   "link": "https://www.instagram.com/reel/DYTDJrcxZq0/",
-   "views": 1283,
-   "reach": 804,
-   "saved": 0,
-   "shares": 7,
-   "assistido_s": 9.1
-  },
-  {
-   "id": "18440755105143977",
-   "postado_em": "2026-05-12T00:15:10+0000",
-   "titulo": "Semaforos vermelhos na sua vida? Você não está só.",
-   "curtidas": 38,
-   "comentarios": 2,
-   "link": "https://www.instagram.com/reel/DYN9dmAhxCf/",
-   "views": 1087,
-   "reach": 656,
-   "saved": 2,
-   "shares": 5,
-   "assistido_s": 8.7
   }
  ]
 }
