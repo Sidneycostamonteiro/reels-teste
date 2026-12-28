@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-28T17:12:31+00:00",
+ "atualizado": "2026-12-28T21:00:25+00:00",
  "ve_visualizacoes": true,
  "limite": {
-  "quota_usage": 3,
+  "quota_usage": 7,
   "config": {
    "quota_total": 100,
    "quota_duration": 86400
@@ -528,11 +528,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhfxlH7Nob9/",
-   "views": 8,
-   "reach": 6,
+   "views": 20,
+   "reach": 15,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 6.3
+   "assistido_s": 17.0
   },
   {
    "id": "18031664327868611",
@@ -543,11 +543,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhf4XKJR9rh/",
-   "views": 2,
-   "reach": 1,
+   "views": 18,
+   "reach": 14,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 0.4
+   "assistido_s": 3.0
   },
   {
    "id": "18113965553205628",
@@ -558,6 +558,66 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhf_jj0hG0w/",
+   "views": 10,
+   "reach": 7,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 6.3
+  },
+  {
+   "id": "17924022744657760",
+   "tema": "frase-da-infancia",
+   "arquivo": "038-frase-da-infancia-v2.mp4",
+   "postado_em": "2026-12-28T17:56:43.017447+00:00",
+   "titulo": "Tem frase de infância mandando no seu preço.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhgFqzbKZkV/",
+   "views": 6,
+   "reach": 5,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 3.0
+  },
+  {
+   "id": "18072446360650110",
+   "tema": "so-critica",
+   "arquivo": "039-so-critica-v1.mp4",
+   "postado_em": "2026-12-28T19:04:59.815242+00:00",
+   "titulo": "Se seu nome no celular da equipe dá medo, olha pra isso.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhgNf5zNHFt/",
+   "views": 1,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 2.9
+  },
+  {
+   "id": "18123449431801383",
+   "tema": "montanha-errada",
+   "arquivo": "040-montanha-errada-v2.mp4",
+   "postado_em": "2026-12-28T19:56:39.807084+00:00",
+   "titulo": "Chegar lá e não sentir nada também é um aviso.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhgTaJtMSnf/",
+   "views": 1,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
+  },
+  {
+   "id": "18492314404117600",
+   "tema": "carro-maior",
+   "arquivo": "041-carro-maior-v1.mp4",
+   "postado_em": "2026-12-28T20:54:05.057696+00:00",
+   "titulo": "Você ganha mais que antes. Por que o aperto é o mesmo?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhgZ-6Nz-wl/",
    "views": 0,
    "reach": 0,
    "saved": 0,
@@ -573,11 +633,11 @@
    "curtidas": 30,
    "comentarios": 9,
    "link": "https://www.instagram.com/reel/Dg8ULwFMdhN/",
-   "views": 774,
-   "reach": 460,
+   "views": 775,
+   "reach": 465,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 8.4
+   "assistido_s": 8.5
   },
   {
    "id": "18106233608382763",
@@ -586,8 +646,8 @@
    "curtidas": 80,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DglKN6IsOr8/",
-   "views": 2034,
-   "reach": 1454,
+   "views": 2040,
+   "reach": 1460,
    "saved": 6,
    "shares": 17,
    "assistido_s": 6.6
@@ -600,7 +660,7 @@
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/Dgf-VJrMHSR/",
    "views": 694,
-   "reach": 509,
+   "reach": 513,
    "saved": 1,
    "shares": 4,
    "assistido_s": 7.0
@@ -612,8 +672,8 @@
    "curtidas": 19,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DgVsTOOMc3v/",
-   "views": 489,
-   "reach": 338,
+   "views": 493,
+   "reach": 341,
    "saved": 0,
    "shares": 1,
    "assistido_s": 8.1
@@ -625,7 +685,7 @@
    "curtidas": 36,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DgQis_EstLp/",
-   "views": 842,
+   "views": 843,
    "reach": 550,
    "saved": 1,
    "shares": 6,
@@ -638,8 +698,8 @@
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgLZHaHMbEg/",
-   "views": 459,
-   "reach": 288,
+   "views": 460,
+   "reach": 291,
    "saved": 1,
    "shares": 1,
    "assistido_s": 7.6
@@ -651,11 +711,11 @@
    "curtidas": 26,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DgGPiJkMCSN/",
-   "views": 1134,
-   "reach": 676,
+   "views": 1136,
+   "reach": 679,
    "saved": 1,
    "shares": 9,
-   "assistido_s": 6.0
+   "assistido_s": 5.9
   },
   {
    "id": "18084695483413054",
@@ -664,7 +724,7 @@
    "curtidas": 66,
    "comentarios": 2,
    "link": "https://www.instagram.com/reel/DgBF79vspgt/",
-   "views": 2888,
+   "views": 2889,
    "reach": 2110,
    "saved": 1,
    "shares": 10,
@@ -690,8 +750,8 @@
    "curtidas": 16,
    "comentarios": 3,
    "link": "https://www.instagram.com/reel/Df2yzKsMOYE/",
-   "views": 639,
-   "reach": 383,
+   "views": 641,
+   "reach": 385,
    "saved": 1,
    "shares": 2,
    "assistido_s": 5.3
@@ -704,7 +764,7 @@
    "comentarios": 5,
    "link": "https://www.instagram.com/reel/DfxqTMqsJnE/",
    "views": 1399,
-   "reach": 926,
+   "reach": 928,
    "saved": 1,
    "shares": 6,
    "assistido_s": 3.6
@@ -756,7 +816,7 @@
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DfdCyZSs3T1/",
    "views": 955,
-   "reach": 778,
+   "reach": 779,
    "saved": 0,
    "shares": 2,
    "assistido_s": 3.2
@@ -768,8 +828,8 @@
    "curtidas": 37,
    "comentarios": 4,
    "link": "https://www.instagram.com/reel/DfX6WJKM8IQ/",
-   "views": 984,
-   "reach": 604,
+   "views": 985,
+   "reach": 605,
    "saved": 1,
    "shares": 4,
    "assistido_s": 10.4
@@ -794,7 +854,7 @@
    "curtidas": 27,
    "comentarios": 3,
    "link": "https://www.instagram.com/reel/DfIcCxHNTgL/",
-   "views": 908,
+   "views": 909,
    "reach": 599,
    "saved": 1,
    "shares": 3,
@@ -885,7 +945,7 @@
    "curtidas": 79,
    "comentarios": 15,
    "link": "https://www.instagram.com/reel/Deh1rMssBnR/",
-   "views": 2044,
+   "views": 2045,
    "reach": 1266,
    "saved": 2,
    "shares": 178,
@@ -925,7 +985,7 @@
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DeXijRLMRIk/",
    "views": 1156,
-   "reach": 730,
+   "reach": 733,
    "saved": 0,
    "shares": 3,
    "assistido_s": 7.8
@@ -951,7 +1011,7 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DeSY4jSMv22/",
    "views": 1062,
-   "reach": 782,
+   "reach": 783,
    "saved": 0,
    "shares": 2,
    "assistido_s": 6.0
@@ -1028,8 +1088,8 @@
    "curtidas": 32,
    "comentarios": 9,
    "link": "https://www.instagram.com/reel/DdZvdK9Bz8M/",
-   "views": 832,
-   "reach": 611,
+   "views": 833,
+   "reach": 612,
    "saved": 0,
    "shares": 119,
    "assistido_s": 14.2
@@ -1041,7 +1101,7 @@
    "curtidas": 39,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DdUlz1ehT3F/",
-   "views": 1744,
+   "views": 1745,
    "reach": 1232,
    "saved": 5,
    "shares": 4,
@@ -1054,8 +1114,8 @@
    "curtidas": 15,
    "comentarios": 2,
    "link": "https://www.instagram.com/reel/DdPcMGWhY_U/",
-   "views": 466,
-   "reach": 270,
+   "views": 468,
+   "reach": 271,
    "saved": 0,
    "shares": 1,
    "assistido_s": 10.7
@@ -1067,8 +1127,8 @@
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DdKSsoYhi6W/",
-   "views": 583,
-   "reach": 428,
+   "views": 584,
+   "reach": 429,
    "saved": 0,
    "shares": 0,
    "assistido_s": 4.5
@@ -1120,7 +1180,7 @@
    "comentarios": 2,
    "link": "https://www.instagram.com/reel/Dc1ylOChT3V/",
    "views": 1283,
-   "reach": 869,
+   "reach": 870,
    "saved": 2,
    "shares": 3,
    "assistido_s": 8.1
@@ -1132,8 +1192,8 @@
    "curtidas": 46,
    "comentarios": 9,
    "link": "https://www.instagram.com/reel/DchF33bxtPm/",
-   "views": 1242,
-   "reach": 753,
+   "views": 1243,
+   "reach": 754,
    "saved": 0,
    "shares": 8,
    "assistido_s": 8.0
@@ -1145,11 +1205,11 @@
    "curtidas": 51,
    "comentarios": 2,
    "link": "https://www.instagram.com/reel/DcRxuCTxYad/",
-   "views": 1479,
+   "views": 1481,
    "reach": 1107,
    "saved": 2,
    "shares": 4,
-   "assistido_s": 14.8
+   "assistido_s": 14.7
   },
   {
    "id": "18086228228210838",
@@ -1280,58 +1340,6 @@
    "saved": 0,
    "shares": 7,
    "assistido_s": 10.9
-  },
-  {
-   "id": "18353661577211413",
-   "postado_em": "2026-05-24T23:45:13+0000",
-   "titulo": "A procrastinação não é só falta de vontade, sabia?",
-   "curtidas": 14,
-   "comentarios": 3,
-   "link": "https://www.instagram.com/reel/DYvYYRlhLQV/",
-   "views": 1052,
-   "reach": 762,
-   "saved": 2,
-   "shares": 7,
-   "assistido_s": 7.8
-  },
-  {
-   "id": "18022853612828137",
-   "postado_em": "2026-05-22T23:45:09+0000",
-   "titulo": "Ser valorizado é encontrar seu ambiente. Onde você está, seu valor é realmente visto?",
-   "curtidas": 20,
-   "comentarios": 6,
-   "link": "https://www.instagram.com/reel/DYqOxPeB68C/",
-   "views": 756,
-   "reach": 506,
-   "saved": 0,
-   "shares": 0,
-   "assistido_s": 10.7
-  },
-  {
-   "id": "17939106108209591",
-   "postado_em": "2026-05-19T01:10:12+0000",
-   "titulo": "Isso é um pouco doque acontece nos bastidores.",
-   "curtidas": 19,
-   "comentarios": 2,
-   "link": "https://www.instagram.com/reel/DYgFUJJhHEI/",
-   "views": 421,
-   "reach": 292,
-   "saved": 0,
-   "shares": 2,
-   "assistido_s": 10.3
-  },
-  {
-   "id": "18005717612873115",
-   "postado_em": "2026-05-15T22:55:12+0000",
-   "titulo": "Quantas vezes você adia o seu próximo nível por *superanalisar* demais?",
-   "curtidas": 26,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DYYHgUgBpJJ/",
-   "views": 726,
-   "reach": 538,
-   "saved": 0,
-   "shares": 21,
-   "assistido_s": 6.3
   }
  ]
 }
