@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-28T13:31:29+00:00",
+ "atualizado": "2026-12-28T15:41:38+00:00",
  "ve_visualizacoes": true,
  "limite": {
-  "quota_usage": 2,
+  "quota_usage": 1,
   "config": {
    "quota_total": 100,
    "quota_duration": 86400
@@ -484,10 +484,10 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhc_Rzhs164/",
    "views": 47,
-   "reach": 32,
+   "reach": 33,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 11.9
+   "assistido_s": 11.6
   },
   {
    "id": "18124913645050156",
@@ -498,11 +498,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhdFTqaAf12/",
-   "views": 0,
-   "reach": 0,
+   "views": 2,
+   "reach": 1,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 0.0
+   "assistido_s": 1.4
   },
   {
    "id": "18100382972183404",
@@ -518,6 +518,21 @@
    "saved": 0,
    "shares": 0,
    "assistido_s": 2.9
+  },
+  {
+   "id": "18179086558500301",
+   "tema": "meu-jeito",
+   "arquivo": "035-meu-jeito-v1.mp4",
+   "postado_em": "2026-12-28T15:01:03.850272+00:00",
+   "titulo": "\"Eu sou assim mesmo\" já te custou quanto?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhfxlH7Nob9/",
+   "views": 1,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
   }
  ],
  "antigos": [
@@ -1313,19 +1328,6 @@
    "saved": 2,
    "shares": 5,
    "assistido_s": 8.7
-  },
-  {
-   "id": "18101336312066804",
-   "postado_em": "2026-05-09T22:40:11+0000",
-   "titulo": "Trocou a ambição por um desejo de parar?",
-   "curtidas": 31,
-   "comentarios": 2,
-   "link": "https://www.instagram.com/reel/DYIpEgcBK-h/",
-   "views": 721,
-   "reach": 559,
-   "saved": 2,
-   "shares": 3,
-   "assistido_s": 8.4
   }
  ]
 }
