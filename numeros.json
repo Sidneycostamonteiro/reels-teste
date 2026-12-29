@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-28T21:00:25+00:00",
+ "atualizado": "2026-12-29T02:09:33+00:00",
  "ve_visualizacoes": true,
  "limite": {
-  "quota_usage": 7,
+  "quota_usage": 11,
   "config": {
    "quota_total": 100,
    "quota_duration": 86400
@@ -484,7 +484,7 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhc_Rzhs164/",
    "views": 47,
-   "reach": 33,
+   "reach": 34,
    "saved": 0,
    "shares": 0,
    "assistido_s": 11.6
@@ -528,11 +528,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhfxlH7Nob9/",
-   "views": 20,
-   "reach": 15,
+   "views": 30,
+   "reach": 24,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 17.0
+   "assistido_s": 11.7
   },
   {
    "id": "18031664327868611",
@@ -543,11 +543,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhf4XKJR9rh/",
-   "views": 18,
-   "reach": 14,
+   "views": 25,
+   "reach": 21,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 3.0
+   "assistido_s": 2.6
   },
   {
    "id": "18113965553205628",
@@ -558,11 +558,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhf_jj0hG0w/",
-   "views": 10,
-   "reach": 7,
+   "views": 13,
+   "reach": 10,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 6.3
+   "assistido_s": 6.1
   },
   {
    "id": "17924022744657760",
@@ -570,14 +570,14 @@
    "arquivo": "038-frase-da-infancia-v2.mp4",
    "postado_em": "2026-12-28T17:56:43.017447+00:00",
    "titulo": "Tem frase de infância mandando no seu preço.",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgFqzbKZkV/",
-   "views": 6,
-   "reach": 5,
+   "views": 8,
+   "reach": 6,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 3.0
+   "assistido_s": 3.2
   },
   {
    "id": "18072446360650110",
@@ -588,11 +588,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgNf5zNHFt/",
-   "views": 1,
-   "reach": 0,
+   "views": 2,
+   "reach": 1,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 2.9
+   "assistido_s": 2.2
   },
   {
    "id": "18123449431801383",
@@ -603,11 +603,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgTaJtMSnf/",
-   "views": 1,
-   "reach": 0,
+   "views": 3,
+   "reach": 3,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 0.0
+   "assistido_s": 7.2
   },
   {
    "id": "18492314404117600",
@@ -618,6 +618,66 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgZ-6Nz-wl/",
+   "views": 3,
+   "reach": 3,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 5.1
+  },
+  {
+   "id": "17921600151473282",
+   "tema": "olho-no-olho",
+   "arquivo": "042-olho-no-olho-v2.mp4",
+   "postado_em": "2026-12-28T21:51:41.280861+00:00",
+   "titulo": "Tem conversa que não cabe em mensagem.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhggkuDiSk1/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
+  },
+  {
+   "id": "17977534365195827",
+   "tema": "ninguem-me-ajuda",
+   "arquivo": "043-ninguem-me-ajuda-v1.mp4",
+   "postado_em": "2026-12-28T22:54:28.550604+00:00",
+   "titulo": "Ninguém te ajuda, ou você nunca pediu?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhgnwxnyB3Y/",
+   "views": 6,
+   "reach": 5,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 1.5
+  },
+  {
+   "id": "17973421902207759",
+   "tema": "meu-jeito",
+   "arquivo": "044-meu-jeito-v2.mp4",
+   "postado_em": "2026-12-28T23:52:14.531219+00:00",
+   "titulo": "\"Eu sou assim mesmo\" já te custou quanto?",
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhguYEdCjPZ/",
+   "views": 35,
+   "reach": 29,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 3.6
+  },
+  {
+   "id": "18140370286669214",
+   "tema": "frase-da-infancia",
+   "arquivo": "045-frase-da-infancia-v1.mp4",
+   "postado_em": "2026-12-29T02:02:18.718971+00:00",
+   "titulo": "Qual frase sobre dinheiro você ouviu quando era criança?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dhg9Qk8zWMB/",
    "views": 0,
    "reach": 0,
    "saved": 0,
@@ -633,11 +693,11 @@
    "curtidas": 30,
    "comentarios": 9,
    "link": "https://www.instagram.com/reel/Dg8ULwFMdhN/",
-   "views": 775,
-   "reach": 465,
+   "views": 776,
+   "reach": 466,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 8.5
+   "assistido_s": 8.4
   },
   {
    "id": "18106233608382763",
@@ -1288,58 +1348,6 @@
    "saved": 2,
    "shares": 1,
    "assistido_s": 15.9
-  },
-  {
-   "id": "17889513279535545",
-   "postado_em": "2026-05-30T23:46:36+0000",
-   "titulo": "Parado por esperar o momento certo? A Mel Robbins nos lembra que clareza e coragem vêm da ",
-   "curtidas": 39,
-   "comentarios": 2,
-   "link": "https://www.instagram.com/reel/DY-1AnMxi8O/",
-   "views": 919,
-   "reach": 634,
-   "saved": 1,
-   "shares": 1,
-   "assistido_s": 4.2
-  },
-  {
-   "id": "18065350154686804",
-   "postado_em": "2026-05-28T14:37:50+0000",
-   "titulo": "Enfim a escala 6X1",
-   "curtidas": 37,
-   "comentarios": 2,
-   "link": "https://www.instagram.com/reel/DY4szkRR3jZ/",
-   "views": 971,
-   "reach": 669,
-   "saved": 0,
-   "shares": 4,
-   "assistido_s": 12.9
-  },
-  {
-   "id": "18183662935386404",
-   "postado_em": "2026-05-27T23:07:44+0000",
-   "titulo": "Cansado de ter que se justificar sempre? ✨",
-   "curtidas": 24,
-   "comentarios": 3,
-   "link": "https://www.instagram.com/reel/DY3CY2URrt9/",
-   "views": 704,
-   "reach": 508,
-   "saved": 0,
-   "shares": 0,
-   "assistido_s": 5.4
-  },
-  {
-   "id": "17918009400361982",
-   "postado_em": "2026-05-26T12:19:44+0000",
-   "titulo": "Qual o real motivo que você tá buscando para mudar de vida?",
-   "curtidas": 45,
-   "comentarios": 5,
-   "link": "https://www.instagram.com/reel/DYzTa1XRdib/",
-   "views": 1039,
-   "reach": 697,
-   "saved": 0,
-   "shares": 7,
-   "assistido_s": 10.9
   }
  ]
 }
