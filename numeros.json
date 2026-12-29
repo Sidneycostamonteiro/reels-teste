@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-29T09:15:28+00:00",
+ "atualizado": "2026-12-29T13:26:19+00:00",
  "ve_visualizacoes": true,
  "limite": {
-  "quota_usage": 11,
+  "quota_usage": 14,
   "config": {
    "quota_total": 100,
    "quota_duration": 86400
@@ -528,11 +528,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhfxlH7Nob9/",
-   "views": 37,
-   "reach": 28,
+   "views": 38,
+   "reach": 30,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 11.7
+   "assistido_s": 11.0
   },
   {
    "id": "18031664327868611",
@@ -543,11 +543,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhf4XKJR9rh/",
-   "views": 29,
-   "reach": 25,
+   "views": 31,
+   "reach": 27,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 2.5
+   "assistido_s": 2.4
   },
   {
    "id": "18113965553205628",
@@ -558,11 +558,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhf_jj0hG0w/",
-   "views": 15,
-   "reach": 11,
+   "views": 20,
+   "reach": 15,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 6.1
+   "assistido_s": 5.7
   },
   {
    "id": "17924022744657760",
@@ -573,11 +573,11 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgFqzbKZkV/",
-   "views": 26,
-   "reach": 22,
+   "views": 27,
+   "reach": 23,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 6.2
+   "assistido_s": 6.1
   },
   {
    "id": "18072446360650110",
@@ -603,11 +603,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgTaJtMSnf/",
-   "views": 4,
-   "reach": 4,
+   "views": 6,
+   "reach": 6,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 7.0
+   "assistido_s": 5.6
   },
   {
    "id": "18492314404117600",
@@ -618,11 +618,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgZ-6Nz-wl/",
-   "views": 21,
-   "reach": 19,
+   "views": 24,
+   "reach": 22,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 6.2
+   "assistido_s": 5.5
   },
   {
    "id": "17921600151473282",
@@ -634,10 +634,10 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhggkuDiSk1/",
    "views": 1,
-   "reach": 0,
+   "reach": 1,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 0.0
+   "assistido_s": 0.3
   },
   {
    "id": "17977534365195827",
@@ -648,11 +648,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgnwxnyB3Y/",
-   "views": 8,
-   "reach": 7,
+   "views": 9,
+   "reach": 8,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 3.7
+   "assistido_s": 3.4
   },
   {
    "id": "17973421902207759",
@@ -683,6 +683,51 @@
    "saved": 0,
    "shares": 0,
    "assistido_s": 3.9
+  },
+  {
+   "id": "17895096939622296",
+   "tema": "melhor-esquecido",
+   "arquivo": "046-melhor-esquecido-v2.mp4",
+   "postado_em": "2026-12-29T11:01:08.754686+00:00",
+   "titulo": "Sua atenção está em quem quer crescer ou em quem não quer?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dhh66tHgBh9/",
+   "views": 2,
+   "reach": 2,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 1.4
+  },
+  {
+   "id": "17971562849982514",
+   "tema": "montanha-errada",
+   "arquivo": "047-montanha-errada-v1.mp4",
+   "postado_em": "2026-12-29T11:57:02.598494+00:00",
+   "titulo": "Chegar lá e não sentir nada também é um aviso.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhiBTycBP7W/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
+  },
+  {
+   "id": "18112962563346955",
+   "tema": "so-critica",
+   "arquivo": "048-so-critica-v2.mp4",
+   "postado_em": "2026-12-29T13:12:50.681395+00:00",
+   "titulo": "Se seu nome no celular da equipe dá medo, olha pra isso.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhiJ_O-pNdI/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
   }
  ],
  "antigos": [
@@ -1322,32 +1367,6 @@
    "saved": 0,
    "shares": 7,
    "assistido_s": 9.5
-  },
-  {
-   "id": "18437406064122268",
-   "postado_em": "2026-08-09T21:19:42+0000",
-   "titulo": "Alguns legados não são herdados. São escolhidos…",
-   "curtidas": 155,
-   "comentarios": 34,
-   "link": "https://www.instagram.com/reel/Db1Y1ApP0HM/",
-   "views": 3161,
-   "reach": 1746,
-   "saved": 0,
-   "shares": 129,
-   "assistido_s": 18.9
-  },
-  {
-   "id": "18145160572538103",
-   "postado_em": "2026-07-29T17:20:54+0000",
-   "titulo": "O que tem te impedindo de agir!?",
-   "curtidas": 60,
-   "comentarios": 6,
-   "link": "https://www.instagram.com/reel/DbYor8_ReHR/",
-   "views": 2248,
-   "reach": 1775,
-   "saved": 2,
-   "shares": 1,
-   "assistido_s": 15.9
   }
  ]
 }
