@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T17:08:32+00:00",
+ "atualizado": "2026-12-29T21:01:17+00:00",
  "ve_visualizacoes": true,
  "limite": {
   "quota_usage": 15,
@@ -604,10 +604,10 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgTaJtMSnf/",
    "views": 8,
-   "reach": 7,
+   "reach": 8,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 5.0
+   "assistido_s": 4.5
   },
   {
    "id": "18492314404117600",
@@ -618,7 +618,7 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgZ-6Nz-wl/",
-   "views": 26,
+   "views": 27,
    "reach": 24,
    "saved": 0,
    "shares": 0,
@@ -768,11 +768,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhidGwRqc4T/",
-   "views": 6,
-   "reach": 5,
+   "views": 8,
+   "reach": 7,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 3.5
+   "assistido_s": 2.9
   },
   {
    "id": "17959735335345376",
@@ -783,6 +783,66 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhikD-gBaWZ/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
+  },
+  {
+   "id": "18135977734625827",
+   "tema": "medo-nao-e-respeito",
+   "arquivo": "053-medo-nao-e-respeito-v1.mp4",
+   "postado_em": "2026-12-29T17:55:57.241044+00:00",
+   "titulo": "Silêncio quando você chega não é respeito.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhiqZG0qSs2/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
+  },
+  {
+   "id": "18103353350447328",
+   "tema": "apagar-incendio",
+   "arquivo": "054-apagar-incendio-v2.mp4",
+   "postado_em": "2026-12-29T19:08:32.888516+00:00",
+   "titulo": "Correu o dia inteiro e não fez nada do que importava?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhiysoyNpd8/",
+   "views": 1,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 2.7
+  },
+  {
+   "id": "17877249831645809",
+   "tema": "comparacao",
+   "arquivo": "055-comparacao-v1.mp4",
+   "postado_em": "2026-12-29T20:00:17.376810+00:00",
+   "titulo": "Você deu parabéns. Mas doeu, né?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dhi4nviBenn/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
+  },
+  {
+   "id": "18120793099856324",
+   "tema": "plano-na-gaveta",
+   "arquivo": "056-plano-na-gaveta-v2.mp4",
+   "postado_em": "2026-12-29T20:56:01.323800+00:00",
+   "titulo": "Todo começo de ano o mesmo plano. O que falta?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dhi-_9zhF6d/",
    "views": 0,
    "reach": 0,
    "saved": 0,
@@ -1305,7 +1365,7 @@
    "curtidas": 17,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DdFJDXkhaim/",
-   "views": 873,
+   "views": 874,
    "reach": 600,
    "saved": 0,
    "shares": 3,
@@ -1336,58 +1396,6 @@
    "saved": 0,
    "shares": 5,
    "assistido_s": 5.6
-  },
-  {
-   "id": "18145659187560314",
-   "postado_em": "2026-09-03T21:35:06+0000",
-   "titulo": "Você não precisa salvar todo mundo.",
-   "curtidas": 36,
-   "comentarios": 2,
-   "link": "https://www.instagram.com/reel/Dc1ylOChT3V/",
-   "views": 1283,
-   "reach": 870,
-   "saved": 2,
-   "shares": 3,
-   "assistido_s": 8.1
-  },
-  {
-   "id": "17990705466040049",
-   "postado_em": "2026-08-26T20:40:53+0000",
-   "titulo": "Nem todos os pilares da sua vida precisam da mesma atenção ao mesmo tempo.",
-   "curtidas": 46,
-   "comentarios": 9,
-   "link": "https://www.instagram.com/reel/DchF33bxtPm/",
-   "views": 1243,
-   "reach": 754,
-   "saved": 0,
-   "shares": 8,
-   "assistido_s": 8.0
-  },
-  {
-   "id": "18050042030796335",
-   "postado_em": "2026-08-20T21:57:09+0000",
-   "titulo": "E se o comportamento que você chama de “problema” for apenas uma diferença de perfil?",
-   "curtidas": 51,
-   "comentarios": 2,
-   "link": "https://www.instagram.com/reel/DcRxuCTxYad/",
-   "views": 1481,
-   "reach": 1107,
-   "saved": 2,
-   "shares": 4,
-   "assistido_s": 14.7
-  },
-  {
-   "id": "18086228228210838",
-   "postado_em": "2026-08-18T21:07:38+0000",
-   "titulo": "Escassez não é ter pouco. E abundância não é ter muito.",
-   "curtidas": 20,
-   "comentarios": 4,
-   "link": "https://www.instagram.com/reel/DcMik7Exgjg/",
-   "views": 611,
-   "reach": 378,
-   "saved": 0,
-   "shares": 0,
-   "assistido_s": 8.2
   }
  ]
 }
