@@ -564,8 +564,9 @@
   "video": "sobra-pra-casa",
   "arquivo": "057-sobra-pra-casa-v1.mp4",
   "legenda": "Paciência com cliente difícil. E em casa?\n\nSegue @sidneycostaneto para mais.\n\nNarração com voz gerada por IA.",
-  "status": "pendente",
-  "origem": "2026-12-29/31-12 10h - sobra-pra-casa v1.mp4"
+  "status": "erro",
+  "origem": "2026-12-29/31-12 10h - sobra-pra-casa v1.mp4",
+  "erro": "Meta 500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AmvTebAutPtWTy-xDZQN2qU\"}}"
  },
  {
   "data": "2026-12-28",
