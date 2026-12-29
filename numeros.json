@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-29T13:26:19+00:00",
+ "atualizado": "2026-12-29T17:08:32+00:00",
  "ve_visualizacoes": true,
  "limite": {
-  "quota_usage": 14,
+  "quota_usage": 15,
   "config": {
    "quota_total": 100,
    "quota_duration": 86400
@@ -558,11 +558,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhf_jj0hG0w/",
-   "views": 20,
-   "reach": 15,
+   "views": 21,
+   "reach": 16,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 5.7
+   "assistido_s": 5.8
   },
   {
    "id": "17924022744657760",
@@ -573,11 +573,11 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgFqzbKZkV/",
-   "views": 27,
-   "reach": 23,
+   "views": 33,
+   "reach": 28,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 6.1
+   "assistido_s": 6.2
   },
   {
    "id": "18072446360650110",
@@ -603,11 +603,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgTaJtMSnf/",
-   "views": 6,
-   "reach": 6,
+   "views": 8,
+   "reach": 7,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 5.6
+   "assistido_s": 5.0
   },
   {
    "id": "18492314404117600",
@@ -618,11 +618,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgZ-6Nz-wl/",
-   "views": 24,
-   "reach": 22,
+   "views": 26,
+   "reach": 24,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 5.5
+   "assistido_s": 5.2
   },
   {
    "id": "17921600151473282",
@@ -663,8 +663,8 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhguYEdCjPZ/",
-   "views": 114,
-   "reach": 98,
+   "views": 115,
+   "reach": 99,
    "saved": 0,
    "shares": 0,
    "assistido_s": 4.9
@@ -723,6 +723,66 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhiJ_O-pNdI/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
+  },
+  {
+   "id": "18118434241894234",
+   "tema": "olho-no-olho",
+   "arquivo": "049-olho-no-olho-v1.mp4",
+   "postado_em": "2026-12-29T14:12:17.093466+00:00",
+   "titulo": "Tem conversa que não cabe em mensagem.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhiQyccswHL/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
+  },
+  {
+   "id": "18396272320238296",
+   "tema": "carro-maior",
+   "arquivo": "050-carro-maior-v2.mp4",
+   "postado_em": "2026-12-29T15:01:29.946356+00:00",
+   "titulo": "Você ganha mais que antes. Por que o aperto é o mesmo?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhiWbKPSZ1C/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
+  },
+  {
+   "id": "18113056112258498",
+   "tema": "como-foi-seu-dia",
+   "arquivo": "051-como-foi-seu-dia-v1.mp4",
+   "postado_em": "2026-12-29T15:59:49.359922+00:00",
+   "titulo": "Quando a resposta é sempre \"bem\", olha pra pergunta.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhidGwRqc4T/",
+   "views": 6,
+   "reach": 5,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 3.5
+  },
+  {
+   "id": "17959735335345376",
+   "tema": "trata-todos-igual",
+   "arquivo": "052-trata-todos-igual-v2.mp4",
+   "postado_em": "2026-12-29T17:00:39.453049+00:00",
+   "titulo": "Já explicou três vezes? Talvez não seja ele.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhikD-gBaWZ/",
    "views": 0,
    "reach": 0,
    "saved": 0,
@@ -1328,45 +1388,6 @@
    "saved": 0,
    "shares": 0,
    "assistido_s": 8.2
-  },
-  {
-   "id": "18336597736250585",
-   "postado_em": "2026-08-17T20:36:59+0000",
-   "titulo": "Nem todo mundo que você ama vai querer crescer com você.",
-   "curtidas": 37,
-   "comentarios": 1,
-   "link": "https://www.instagram.com/reel/DcJ6T5oxedn/",
-   "views": 740,
-   "reach": 489,
-   "saved": 0,
-   "shares": 67,
-   "assistido_s": 8.6
-  },
-  {
-   "id": "17983561179047929",
-   "postado_em": "2026-08-12T20:40:06+0000",
-   "titulo": "Desde novo, acompanhei de perto a transformação que meu pai viveu no método CIS e, com o t",
-   "curtidas": 56,
-   "comentarios": 6,
-   "link": "https://www.instagram.com/reel/Db9CzJMhk17/",
-   "views": 1559,
-   "reach": 942,
-   "saved": 2,
-   "shares": 1,
-   "assistido_s": 16.1
-  },
-  {
-   "id": "18149483389518204",
-   "postado_em": "2026-08-11T20:46:16+0000",
-   "titulo": "Você pode estar investindo muito em marketing e, ainda assim, falando com as pessoas errad",
-   "curtidas": 22,
-   "comentarios": 6,
-   "link": "https://www.instagram.com/reel/Db6ekC-tLMc/",
-   "views": 934,
-   "reach": 575,
-   "saved": 0,
-   "shares": 7,
-   "assistido_s": 9.5
   }
  ]
 }
