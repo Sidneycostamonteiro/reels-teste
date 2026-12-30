@@ -591,8 +591,9 @@
   "video": "como-foi-seu-dia",
   "arquivo": "060-como-foi-seu-dia-v2.mp4",
   "legenda": "Sua família responde ou só se defende?\n\nSegue @sidneycostaneto para mais.\n\nNarração com voz gerada por IA.",
-  "status": "pendente",
-  "origem": "2026-12-29/31-12 15h - como-foi-seu-dia v2.mp4"
+  "status": "erro",
+  "origem": "2026-12-29/31-12 15h - como-foi-seu-dia v2.mp4",
+  "erro": "Meta 500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AYZ5bw3_cNuVkwZI2egWCQI\"}}"
  },
  {
   "data": "2026-12-28",
