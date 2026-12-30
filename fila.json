@@ -704,8 +704,9 @@
   "video": "briga-por-preco",
   "arquivo": "072-briga-por-preco-v2.mp4",
   "legenda": "Se ele só fala de preço, foi só isso que ele viu.\n\nSegue @sidneycostaneto para mais.\n\nNarração com voz gerada por IA.",
-  "status": "pendente",
-  "origem": "2026-12-30/01-01 21h - briga-por-preco v2.mp4"
+  "status": "erro",
+  "origem": "2026-12-30/01-01 21h - briga-por-preco v2.mp4",
+  "erro": "Meta 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207078,\"is_transient\":false,\"error_user_msg\":\"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.\",\"error_user_title\":\"Limite exce"
  },
  {
   "data": "2026-12-29",
