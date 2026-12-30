@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-30T13:22:24+00:00",
+ "atualizado": "2026-12-30T17:05:28+00:00",
  "ve_visualizacoes": true,
  "limite": {
-  "quota_usage": 11,
+  "quota_usage": 9,
   "config": {
    "quota_total": 100,
    "quota_duration": 86400
@@ -768,11 +768,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhidGwRqc4T/",
-   "views": 11,
-   "reach": 10,
+   "views": 12,
+   "reach": 11,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 2.2
+   "assistido_s": 2.3
   },
   {
    "id": "17959735335345376",
@@ -858,11 +858,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhkfRyLPWwW/",
-   "views": 0,
-   "reach": 0,
+   "views": 1,
+   "reach": 1,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 0.0
+   "assistido_s": 0.6
   },
   {
    "id": "18008775948035526",
@@ -888,6 +888,36 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhkumOhzm9w/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
+  },
+  {
+   "id": "18146032159618348",
+   "tema": "nao-quer-dinheiro",
+   "arquivo": "065-nao-quer-dinheiro-v1.mp4",
+   "postado_em": "2026-12-30T14:10:49.600799+00:00",
+   "titulo": "O que você acha que o dinheiro vai te fazer sentir?",
+   "curtidas": 6,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dhk1ayKhnDF/",
+   "views": 91,
+   "reach": 77,
+   "saved": 1,
+   "shares": 0,
+   "assistido_s": 3.4
+  },
+  {
+   "id": "18210984028378716",
+   "tema": "sobra-pra-casa",
+   "arquivo": "066-sobra-pra-casa-v2.mp4",
+   "postado_em": "2026-12-30T15:01:23.008932+00:00",
+   "titulo": "Paciência com cliente difícil. E em casa?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dhk7NUitcPH/",
    "views": 0,
    "reach": 0,
    "saved": 0,
@@ -1376,32 +1406,6 @@
    "saved": 5,
    "shares": 4,
    "assistido_s": 8.5
-  },
-  {
-   "id": "18128751958743213",
-   "postado_em": "2026-09-13T20:40:05+0000",
-   "titulo": "Tem gente que fica sentada esperando a sorte mudar. Mas transformação não funciona assim.",
-   "curtidas": 15,
-   "comentarios": 2,
-   "link": "https://www.instagram.com/reel/DdPcMGWhY_U/",
-   "views": 468,
-   "reach": 271,
-   "saved": 0,
-   "shares": 1,
-   "assistido_s": 10.7
-  },
-  {
-   "id": "18099862214429830",
-   "postado_em": "2026-09-11T20:40:06+0000",
-   "titulo": "Se eu pudesse voltar no tempo, diria uma coisa para mim mesmo: desacelerar é acelerar.",
-   "curtidas": 9,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DdKSsoYhi6W/",
-   "views": 584,
-   "reach": 429,
-   "saved": 0,
-   "shares": 0,
-   "assistido_s": 4.5
   }
  ]
 }
