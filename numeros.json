@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T09:10:21+00:00",
+ "atualizado": "2026-12-30T13:22:24+00:00",
  "ve_visualizacoes": true,
  "limite": {
   "quota_usage": 11,
@@ -708,11 +708,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhiBTycBP7W/",
-   "views": 27,
-   "reach": 22,
+   "views": 37,
+   "reach": 34,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 4.1
+   "assistido_s": 4.9
   },
   {
    "id": "18112962563346955",
@@ -768,11 +768,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhidGwRqc4T/",
-   "views": 10,
+   "views": 11,
    "reach": 10,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 2.3
+   "assistido_s": 2.2
   },
   {
    "id": "17959735335345376",
@@ -828,11 +828,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhi4nviBenn/",
-   "views": 5,
-   "reach": 4,
+   "views": 6,
+   "reach": 5,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 1.3
+   "assistido_s": 1.2
   },
   {
    "id": "18120793099856324",
@@ -843,6 +843,51 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhi-_9zhF6d/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
+  },
+  {
+   "id": "17989570242132851",
+   "tema": "medo-nao-e-respeito",
+   "arquivo": "062-medo-nao-e-respeito-v2.mp4",
+   "postado_em": "2026-12-30T10:57:18.601527+00:00",
+   "titulo": "Silêncio quando você chega não é respeito.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhkfRyLPWwW/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
+  },
+  {
+   "id": "18008775948035526",
+   "tema": "plano-na-gaveta",
+   "arquivo": "063-plano-na-gaveta-v1.mp4",
+   "postado_em": "2026-12-30T11:52:58.360661+00:00",
+   "titulo": "Todo começo de ano o mesmo plano. O que falta?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhklpgUNMa5/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
+  },
+  {
+   "id": "18149599747610244",
+   "tema": "comparacao",
+   "arquivo": "064-comparacao-v2.mp4",
+   "postado_em": "2026-12-30T13:11:10.333157+00:00",
+   "titulo": "Você deu parabéns. Mas doeu, né?",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhkumOhzm9w/",
    "views": 0,
    "reach": 0,
    "saved": 0,
@@ -859,7 +904,7 @@
    "comentarios": 9,
    "link": "https://www.instagram.com/reel/Dg8ULwFMdhN/",
    "views": 778,
-   "reach": 469,
+   "reach": 470,
    "saved": 0,
    "shares": 0,
    "assistido_s": 8.5
@@ -871,8 +916,8 @@
    "curtidas": 80,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DglKN6IsOr8/",
-   "views": 2042,
-   "reach": 1462,
+   "views": 2043,
+   "reach": 1464,
    "saved": 6,
    "shares": 17,
    "assistido_s": 6.6
@@ -910,7 +955,7 @@
    "curtidas": 36,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DgQis_EstLp/",
-   "views": 844,
+   "views": 845,
    "reach": 551,
    "saved": 1,
    "shares": 6,
@@ -936,8 +981,8 @@
    "curtidas": 26,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DgGPiJkMCSN/",
-   "views": 1138,
-   "reach": 679,
+   "views": 1139,
+   "reach": 681,
    "saved": 1,
    "shares": 9,
    "assistido_s": 6.0
@@ -1357,45 +1402,6 @@
    "saved": 0,
    "shares": 0,
    "assistido_s": 4.5
-  },
-  {
-   "id": "18123439888873614",
-   "postado_em": "2026-09-09T20:40:05+0000",
-   "titulo": "Você pode estar vivendo um padrão financeiro que nunca escolheu conscientemente.",
-   "curtidas": 17,
-   "comentarios": 1,
-   "link": "https://www.instagram.com/reel/DdFJDXkhaim/",
-   "views": 874,
-   "reach": 600,
-   "saved": 0,
-   "shares": 3,
-   "assistido_s": 5.2
-  },
-  {
-   "id": "18125624437751064",
-   "postado_em": "2026-09-07T20:40:06+0000",
-   "titulo": "Empresário forte não foge do “não”.",
-   "curtidas": 18,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/Dc__fythfEU/",
-   "views": 831,
-   "reach": 544,
-   "saved": 0,
-   "shares": 0,
-   "assistido_s": 5.2
-  },
-  {
-   "id": "17906218503498308",
-   "postado_em": "2026-09-05T20:40:05+0000",
-   "titulo": "Nem tudo que você sente é seu.",
-   "curtidas": 22,
-   "comentarios": 2,
-   "link": "https://www.instagram.com/reel/Dc614C1hDWi/",
-   "views": 1057,
-   "reach": 665,
-   "saved": 0,
-   "shares": 5,
-   "assistido_s": 5.6
   }
  ]
 }
