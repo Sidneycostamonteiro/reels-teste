@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-30T17:05:28+00:00",
+ "atualizado": "2026-12-30T21:00:46+00:00",
  "ve_visualizacoes": true,
  "limite": {
-  "quota_usage": 9,
+  "quota_usage": 5,
   "config": {
    "quota_total": 100,
    "quota_duration": 86400
@@ -900,11 +900,11 @@
    "arquivo": "065-nao-quer-dinheiro-v1.mp4",
    "postado_em": "2026-12-30T14:10:49.600799+00:00",
    "titulo": "O que você acha que o dinheiro vai te fazer sentir?",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhk1ayKhnDF/",
-   "views": 91,
-   "reach": 77,
+   "views": 112,
+   "reach": 95,
    "saved": 1,
    "shares": 0,
    "assistido_s": 3.4
