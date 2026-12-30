@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-29T21:01:17+00:00",
+ "atualizado": "2026-12-30T01:28:58+00:00",
  "ve_visualizacoes": true,
  "limite": {
-  "quota_usage": 15,
+  "quota_usage": 12,
   "config": {
    "quota_total": 100,
    "quota_duration": 86400
@@ -619,10 +619,10 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgZ-6Nz-wl/",
    "views": 27,
-   "reach": 24,
+   "reach": 25,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 5.2
+   "assistido_s": 5.0
   },
   {
    "id": "17921600151473282",
@@ -678,8 +678,8 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhg9Qk8zWMB/",
-   "views": 40,
-   "reach": 32,
+   "views": 41,
+   "reach": 33,
    "saved": 0,
    "shares": 0,
    "assistido_s": 3.9
@@ -768,11 +768,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhidGwRqc4T/",
-   "views": 8,
-   "reach": 7,
+   "views": 10,
+   "reach": 10,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 2.9
+   "assistido_s": 2.3
   },
   {
    "id": "17959735335345376",
@@ -798,11 +798,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhiqZG0qSs2/",
-   "views": 0,
-   "reach": 0,
+   "views": 1,
+   "reach": 1,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 0.0
+   "assistido_s": 1.2
   },
   {
    "id": "18103353350447328",
@@ -813,11 +813,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhiysoyNpd8/",
-   "views": 1,
-   "reach": 1,
+   "views": 3,
+   "reach": 3,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 2.7
+   "assistido_s": 3.4
   },
   {
    "id": "17877249831645809",
@@ -828,11 +828,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhi4nviBenn/",
-   "views": 0,
-   "reach": 0,
+   "views": 3,
+   "reach": 2,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 0.0
+   "assistido_s": 1.1
   },
   {
    "id": "18120793099856324",
@@ -858,11 +858,11 @@
    "curtidas": 30,
    "comentarios": 9,
    "link": "https://www.instagram.com/reel/Dg8ULwFMdhN/",
-   "views": 776,
-   "reach": 466,
+   "views": 778,
+   "reach": 468,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 8.4
+   "assistido_s": 8.5
   },
   {
    "id": "18106233608382763",
@@ -871,8 +871,8 @@
    "curtidas": 80,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DglKN6IsOr8/",
-   "views": 2040,
-   "reach": 1460,
+   "views": 2042,
+   "reach": 1462,
    "saved": 6,
    "shares": 17,
    "assistido_s": 6.6
@@ -884,8 +884,8 @@
    "curtidas": 19,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/Dgf-VJrMHSR/",
-   "views": 694,
-   "reach": 513,
+   "views": 695,
+   "reach": 515,
    "saved": 1,
    "shares": 4,
    "assistido_s": 7.0
@@ -897,8 +897,8 @@
    "curtidas": 19,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DgVsTOOMc3v/",
-   "views": 493,
-   "reach": 341,
+   "views": 495,
+   "reach": 342,
    "saved": 0,
    "shares": 1,
    "assistido_s": 8.1
@@ -910,8 +910,8 @@
    "curtidas": 36,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DgQis_EstLp/",
-   "views": 843,
-   "reach": 550,
+   "views": 844,
+   "reach": 551,
    "saved": 1,
    "shares": 6,
    "assistido_s": 4.6
@@ -923,8 +923,8 @@
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgLZHaHMbEg/",
-   "views": 460,
-   "reach": 291,
+   "views": 461,
+   "reach": 292,
    "saved": 1,
    "shares": 1,
    "assistido_s": 7.6
@@ -936,11 +936,11 @@
    "curtidas": 26,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DgGPiJkMCSN/",
-   "views": 1136,
+   "views": 1138,
    "reach": 679,
    "saved": 1,
    "shares": 9,
-   "assistido_s": 5.9
+   "assistido_s": 6.0
   },
   {
    "id": "18084695483413054",
@@ -949,8 +949,8 @@
    "curtidas": 66,
    "comentarios": 2,
    "link": "https://www.instagram.com/reel/DgBF79vspgt/",
-   "views": 2889,
-   "reach": 2110,
+   "views": 2890,
+   "reach": 2113,
    "saved": 1,
    "shares": 10,
    "assistido_s": 9.9
@@ -975,11 +975,11 @@
    "curtidas": 16,
    "comentarios": 3,
    "link": "https://www.instagram.com/reel/Df2yzKsMOYE/",
-   "views": 641,
-   "reach": 385,
+   "views": 642,
+   "reach": 386,
    "saved": 1,
    "shares": 2,
-   "assistido_s": 5.3
+   "assistido_s": 5.2
   },
   {
    "id": "18143174848626206",
@@ -988,8 +988,8 @@
    "curtidas": 35,
    "comentarios": 5,
    "link": "https://www.instagram.com/reel/DfxqTMqsJnE/",
-   "views": 1399,
-   "reach": 928,
+   "views": 1400,
+   "reach": 929,
    "saved": 1,
    "shares": 6,
    "assistido_s": 3.6
