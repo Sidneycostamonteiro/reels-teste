@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T21:00:46+00:00",
+ "atualizado": "2026-12-31T01:25:56+00:00",
  "ve_visualizacoes": true,
  "limite": {
   "quota_usage": 5,
@@ -858,11 +858,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhkfRyLPWwW/",
-   "views": 1,
-   "reach": 1,
+   "views": 2,
+   "reach": 2,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 0.6
+   "assistido_s": 3.1
   },
   {
    "id": "18008775948035526",
@@ -888,11 +888,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhkumOhzm9w/",
-   "views": 0,
-   "reach": 0,
+   "views": 1,
+   "reach": 1,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 0.0
+   "assistido_s": 1.0
   },
   {
    "id": "18146032159618348",
@@ -903,8 +903,8 @@
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhk1ayKhnDF/",
-   "views": 112,
-   "reach": 95,
+   "views": 114,
+   "reach": 97,
    "saved": 1,
    "shares": 0,
    "assistido_s": 3.4
