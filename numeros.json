@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T13:21:29+00:00",
+ "atualizado": "2026-12-31T17:07:51+00:00",
  "ve_visualizacoes": true,
  "limite": {
   "quota_usage": 5,
@@ -968,6 +968,36 @@
    "saved": 0,
    "shares": 0,
    "assistido_s": 0.0
+  },
+  {
+   "id": "18154658947562650",
+   "tema": "ta-tudo-bem",
+   "arquivo": "081-ta-tudo-bem-v1.mp4",
+   "postado_em": "2026-12-31T14:10:22.155958+00:00",
+   "titulo": "Você responde no automático. E a vida vai junto.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhnaIqOpzse/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
+  },
+  {
+   "id": "18125662148276653",
+   "tema": "o-que-voce-tolera",
+   "arquivo": "082-o-que-voce-tolera-v2.mp4",
+   "postado_em": "2026-12-31T15:01:30.889392+00:00",
+   "titulo": "Seu time já sabe quem é. E tá olhando pra você.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhngBG3BgbD/",
+   "views": 3,
+   "reach": 2,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 1.1
   }
  ],
  "antigos": [
@@ -1386,32 +1416,6 @@
    "saved": 0,
    "shares": 2,
    "assistido_s": 6.7
-  },
-  {
-   "id": "18186582172409376",
-   "postado_em": "2026-09-30T20:40:07+0000",
-   "titulo": "A mudança começa quando você decide agir. ",
-   "curtidas": 17,
-   "comentarios": 5,
-   "link": "https://www.instagram.com/reel/Dd7NtlrsaJK/",
-   "views": 457,
-   "reach": 284,
-   "saved": 0,
-   "shares": 1,
-   "assistido_s": 6.0
-  },
-  {
-   "id": "18628563142022176",
-   "postado_em": "2026-09-28T20:40:07+0000",
-   "titulo": "Resultado não vem de um único dia de intensidade. Vem daquilo que você consegue sustentar ",
-   "curtidas": 17,
-   "comentarios": 5,
-   "link": "https://www.instagram.com/reel/Dd2EHmismKt/",
-   "views": 609,
-   "reach": 375,
-   "saved": 0,
-   "shares": 4,
-   "assistido_s": 6.9
   }
  ]
 }
