@@ -817,8 +817,9 @@
   "video": "concorda-na-reuniao",
   "arquivo": "084-concorda-na-reuniao-v2.mp4",
   "legenda": "A reunião de verdade acontece depois da reunião.\n\nSegue @sidneycostaneto para mais.\n\nNarração com voz gerada por IA.",
-  "status": "pendente",
-  "origem": "2026-12-31/02-01 19h - concorda-na-reuniao v2.mp4"
+  "status": "erro",
+  "origem": "2026-12-31/02-01 19h - concorda-na-reuniao v2.mp4",
+  "erro": "Meta 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207078,\"is_transient\":false,\"error_user_msg\":\"Você atingiu o número máximo de reels de teste que podem ser feitos pela API de Publicação de Conteúdo.\",\"error_user_title\":\"Limite exce"
  },
  {
   "data": "2026-12-31",
