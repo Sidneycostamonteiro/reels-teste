@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T09:10:17+00:00",
+ "atualizado": "2027-01-01T13:21:24+00:00",
  "ve_visualizacoes": true,
  "limite": {
   "quota_usage": 5,
@@ -963,11 +963,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhnTLBfBvuX/",
-   "views": 2,
-   "reach": 2,
+   "views": 3,
+   "reach": 3,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 1.2
+   "assistido_s": 1.0
   },
   {
    "id": "18154658947562650",
@@ -998,6 +998,51 @@
    "saved": 0,
    "shares": 0,
    "assistido_s": 1.4
+  },
+  {
+   "id": "17956344186055266",
+   "tema": "pneu-furado",
+   "arquivo": "093-pneu-furado-v1.mp4",
+   "postado_em": "2027-01-01T10:58:20.972964+00:00",
+   "titulo": "Pedalar mais forte não conserta pneu furado.",
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dhpo-s3xg3G/",
+   "views": 7,
+   "reach": 3,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 5.7
+  },
+  {
+   "id": "18104167583401421",
+   "tema": "filho-escondeu",
+   "arquivo": "094-filho-escondeu-v2.mp4",
+   "postado_em": "2027-01-01T11:53:33.538693+00:00",
+   "titulo": "Antes de perguntar por que ele escondeu, lembra da última vez que ele contou.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhpvTaHyHOi/",
+   "views": 4,
+   "reach": 2,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 2.9
+  },
+  {
+   "id": "18019491069004669",
+   "tema": "cedeu-de-novo",
+   "arquivo": "095-cedeu-de-novo-v1.mp4",
+   "postado_em": "2027-01-01T13:09:00.173133+00:00",
+   "titulo": "Ceder em tudo também estraga a relação.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dhp38Vis9sq/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
   }
  ],
  "antigos": [
@@ -1377,45 +1422,6 @@
    "saved": 0,
    "shares": 0,
    "assistido_s": 6.6
-  },
-  {
-   "id": "18107617460220777",
-   "postado_em": "2026-10-09T20:40:05+0000",
-   "titulo": "Você está apenas consumindo conteúdo e quer saber como transformá-lo em ação real?",
-   "curtidas": 31,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DeSY4jSMv22/",
-   "views": 1062,
-   "reach": 783,
-   "saved": 0,
-   "shares": 2,
-   "assistido_s": 6.0
-  },
-  {
-   "id": "18384638554228808",
-   "postado_em": "2026-10-09T14:30:08+0000",
-   "titulo": "Tem gente que fica sentada esperando a sorte mudar. Mas transformação não funciona assim.",
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DeRughLspl0/",
-   "views": 2,
-   "reach": 2,
-   "saved": 0,
-   "shares": 0,
-   "assistido_s": 7.9
-  },
-  {
-   "id": "18107334884336337",
-   "postado_em": "2026-10-02T20:40:08+0000",
-   "titulo": "Muitas vezes, o que falta não é saber como fazer. É decidir onde você quer chegar! ",
-   "curtidas": 10,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DeAXUemMf6-/",
-   "views": 329,
-   "reach": 200,
-   "saved": 0,
-   "shares": 2,
-   "assistido_s": 6.7
   }
  ]
 }
