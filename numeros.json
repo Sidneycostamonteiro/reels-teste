@@ -1,8 +1,8 @@
 {
- "atualizado": "2027-01-01T13:21:24+00:00",
+ "atualizado": "2027-01-01T17:03:05+00:00",
  "ve_visualizacoes": true,
  "limite": {
-  "quota_usage": 5,
+  "quota_usage": 6,
   "config": {
    "quota_total": 100,
    "quota_duration": 86400
@@ -963,11 +963,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhnTLBfBvuX/",
-   "views": 3,
-   "reach": 3,
+   "views": 4,
+   "reach": 4,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 1.0
+   "assistido_s": 1.1
   },
   {
    "id": "18154658947562650",
@@ -993,11 +993,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhngBG3BgbD/",
-   "views": 5,
-   "reach": 4,
+   "views": 6,
+   "reach": 5,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 1.4
+   "assistido_s": 1.3
   },
   {
    "id": "17956344186055266",
@@ -1008,11 +1008,11 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhpo-s3xg3G/",
-   "views": 7,
-   "reach": 3,
+   "views": 9,
+   "reach": 9,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 5.7
+   "assistido_s": 4.1
   },
   {
    "id": "18104167583401421",
@@ -1023,11 +1023,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhpvTaHyHOi/",
-   "views": 4,
-   "reach": 2,
+   "views": 19,
+   "reach": 17,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 2.9
+   "assistido_s": 3.5
   },
   {
    "id": "18019491069004669",
@@ -1038,6 +1038,51 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhp38Vis9sq/",
+   "views": 21,
+   "reach": 21,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 1.7
+  },
+  {
+   "id": "18033423092930514",
+   "tema": "mensagem-com-raiva",
+   "arquivo": "096-mensagem-com-raiva-v2.mp4",
+   "postado_em": "2027-01-01T14:06:16.343725+00:00",
+   "titulo": "Tá digitando com raiva? Para um minuto aqui.",
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dhp-fv2CURG/",
+   "views": 14,
+   "reach": 6,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 3.4
+  },
+  {
+   "id": "18041370251665709",
+   "tema": "lista-cheia",
+   "arquivo": "097-lista-cheia-v1.mp4",
+   "postado_em": "2027-01-01T14:59:32.094482+00:00",
+   "titulo": "Lista de tarefas cheia não é vida com direção.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhqElUnKTO-/",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "assistido_s": 0.0
+  },
+  {
+   "id": "18061600409580536",
+   "tema": "tarde-demais",
+   "arquivo": "098-tarde-demais-v2.mp4",
+   "postado_em": "2027-01-01T15:59:28.938712+00:00",
+   "titulo": "O tempo vai passar do mesmo jeito.",
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhqLcj2uBJ0/",
    "views": 0,
    "reach": 0,
    "saved": 0,
@@ -1383,45 +1428,6 @@
    "saved": 0,
    "shares": 2,
    "assistido_s": 4.5
-  },
-  {
-   "id": "18117292924792721",
-   "postado_em": "2026-10-13T20:24:10+0000",
-   "titulo": "Resultado não vem de um único dia de intensidade. Vem daquilo que você consegue sustentar ",
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DecqJi3RZgx/",
-   "views": 17,
-   "reach": 17,
-   "saved": 0,
-   "shares": 0,
-   "assistido_s": 4.8
-  },
-  {
-   "id": "18142499737583031",
-   "postado_em": "2026-10-11T20:40:05+0000",
-   "titulo": "A linha entre delegar e controlar é tênue. Um excesso de um lado, ou a falta do outro, pod",
-   "curtidas": 28,
-   "comentarios": 1,
-   "link": "https://www.instagram.com/reel/DeXijRLMRIk/",
-   "views": 1156,
-   "reach": 733,
-   "saved": 0,
-   "shares": 3,
-   "assistido_s": 7.8
-  },
-  {
-   "id": "17907355284595049",
-   "postado_em": "2026-10-09T20:40:06+0000",
-   "titulo": "Quando cheguei aos 25, descobri que o segredo do sucesso não estava nas fórmulas mágicas q",
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DeSY5tnMj5r/",
-   "views": 1,
-   "reach": 1,
-   "saved": 0,
-   "shares": 0,
-   "assistido_s": 6.6
   }
  ]
 }
