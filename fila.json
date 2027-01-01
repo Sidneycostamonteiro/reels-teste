@@ -889,8 +889,9 @@
   "video": "so-queria-ser-ouvido",
   "arquivo": "092-so-queria-ser-ouvido-v2.mp4",
   "legenda": "Às vezes a pessoa só quer que você fique.\n\nSegue @sidneycostaneto para mais.\n\nNarração com voz gerada por IA.",
-  "status": "pendente",
-  "origem": "2026-12-31/02-01 15h - so-queria-ser-ouvido v2.mp4"
+  "status": "erro",
+  "origem": "2026-12-31/02-01 15h - so-queria-ser-ouvido v2.mp4",
+  "erro": "Meta 500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"ACfp2JdtjCCTwARrcmUOocG\"}}"
  },
  {
   "data": "2026-12-31",
