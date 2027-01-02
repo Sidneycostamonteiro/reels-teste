@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T20:58:20+00:00",
+ "atualizado": "2027-01-02T01:26:16+00:00",
  "ve_visualizacoes": true,
  "limite": {
   "quota_usage": 6,
@@ -30,7 +30,7 @@
    "arquivo": "h-historia-almoxarifado.mp4",
    "postado_em": "2026-12-24T16:01:07.019174+00:00",
    "titulo": "Do almoxarifado a sucessor: tudo tem um início.",
-   "curtidas": 1,
+   "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhVlRz1x6vR/",
    "views": 20,
@@ -1005,14 +1005,14 @@
    "arquivo": "093-pneu-furado-v1.mp4",
    "postado_em": "2027-01-01T10:58:20.972964+00:00",
    "titulo": "Pedalar mais forte não conserta pneu furado.",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhpo-s3xg3G/",
-   "views": 9,
-   "reach": 9,
+   "views": 18,
+   "reach": 19,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 4.1
+   "assistido_s": 4.2
   },
   {
    "id": "18104167583401421",
@@ -1023,11 +1023,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhpvTaHyHOi/",
-   "views": 29,
-   "reach": 27,
+   "views": 54,
+   "reach": 48,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 3.9
+   "assistido_s": 4.1
   },
   {
    "id": "18019491069004669",
@@ -1038,11 +1038,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhp38Vis9sq/",
-   "views": 21,
-   "reach": 21,
+   "views": 22,
+   "reach": 22,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 1.7
+   "assistido_s": 1.9
   },
   {
    "id": "18033423092930514",
@@ -1068,11 +1068,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhqElUnKTO-/",
-   "views": 0,
-   "reach": 0,
+   "views": 1,
+   "reach": 1,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 0.0
+   "assistido_s": 1.3
   },
   {
    "id": "18061600409580536",
@@ -1083,11 +1083,11 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhqLcj2uBJ0/",
-   "views": 4,
-   "reach": 3,
+   "views": 18,
+   "reach": 11,
    "saved": 0,
    "shares": 0,
-   "assistido_s": 4.3
+   "assistido_s": 2.8
   }
  ],
  "antigos": [
@@ -1098,8 +1098,8 @@
    "curtidas": 30,
    "comentarios": 9,
    "link": "https://www.instagram.com/reel/Dg8ULwFMdhN/",
-   "views": 778,
-   "reach": 474,
+   "views": 780,
+   "reach": 476,
    "saved": 0,
    "shares": 0,
    "assistido_s": 8.5
@@ -1111,8 +1111,8 @@
    "curtidas": 80,
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/DglKN6IsOr8/",
-   "views": 2046,
-   "reach": 1470,
+   "views": 2050,
+   "reach": 1472,
    "saved": 6,
    "shares": 17,
    "assistido_s": 6.6
@@ -1125,7 +1125,7 @@
    "comentarios": 1,
    "link": "https://www.instagram.com/reel/Dgf-VJrMHSR/",
    "views": 695,
-   "reach": 516,
+   "reach": 517,
    "saved": 1,
    "shares": 4,
    "assistido_s": 7.0
